@@ -1,4 +1,0 @@
-source: https://github.com/kakao/OrchestrationBench (kakao/OrchestrationBench), cloned 2026-12-20, depth 1
-commit: f3596dadffad5eebf5abb281e51e5a239cfbd131
-our additions: config/openrouter.yaml, openrouter_provider.py, orch_kit_run.py, ORCH-KIT.md, and the small
-changes to src/utils/model_factory.py, config_loader.py and evaluation/eval_utils.py named in ORCH-KIT.md

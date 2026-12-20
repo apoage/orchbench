@@ -199,15 +199,17 @@ reading the rules and the situation together, and a typed call gained nothing he
 - `lead-bench/`: the nine situations and `orchestrator_bench.py` (raw API).
 - `claude-cli/`, `hermes-harness/`, `agy-harness/`: the same situations through the three CLIs.
 - `decision-bench/`: the five decision points and runners for Jev, a Hermes one-shot LLM and agy.
-- `orchestrationbench/`: the published benchmark, vendored under Apache-2.0, with an OpenRouter provider and sampler.
+- `orchestrationbench-integration/`: our runner, provider and nine-line patch for the published OrchestrationBench
+  (their code and data are referenced, not copied; `README.md` there says how to reproduce).
 - `results/` has every run record, `tools/` the wrappers, `docs/FINDINGS-2026-12-20.md` every table and caveat.
 
 Keys come from the environment (`OPENROUTER_API_KEY`). Adjust the paths at the top of each wrapper first.
 
 ```bash
 bash tools/bench1_tools.sh run out-run glm-5.4,kimi-k3.1-pro 20 2.00      # lead bench: 20 steps, cost cap
-bash tools/bench2_run.sh seq 16 mistralai/mistral-large-4-0 z-ai/glm-5.4  # published bench: 16 scenarios
-python3 -I decision-bench/decision_bench.py jev --model typesafe/jev-1.14 --logdir out-dec
+python3 -I decision-bench/decision_bench.py jev --model typesafe/jev-1.14 --logdir out-dec   # decision bench
+# published bench: clone kakao/OrchestrationBench at f3596da, apply orchestrationbench-integration/upstream-changes.patch,
+# then: python orch_kit_run.py --models gemini-helium,mistral-large-4-0 --limit 16 --seed 42 --judge z-ai/glm-5.4
 ```
 
 Score with `python3 tools/bench1_tools.py agg out-run.jsonl` and `decision_bench.py score out-dec`. The CLI paths are

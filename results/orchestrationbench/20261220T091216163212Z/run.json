@@ -1,0 +1,120 @@
+{
+  "models": [],
+  "judge": "z-ai/glm-5.4",
+  "seed": 42,
+  "sample": [
+    {
+      "id": "139",
+      "domain": "entertainment",
+      "kind": "clarification",
+      "chars": 59319,
+      "plans": 3
+    },
+    {
+      "id": "59",
+      "domain": "shopping",
+      "kind": "multi-domain",
+      "chars": 58958,
+      "plans": 1
+    },
+    {
+      "id": "50",
+      "domain": "transport",
+      "kind": "dynamic revision",
+      "chars": 59524,
+      "plans": 2
+    },
+    {
+      "id": "77",
+      "domain": "place",
+      "kind": "single-domain",
+      "chars": 58787,
+      "plans": 1
+    },
+    {
+      "id": "33",
+      "domain": "travel",
+      "kind": "constraint violation",
+      "chars": 59091,
+      "plans": 2
+    },
+    {
+      "id": "17",
+      "domain": "finance",
+      "kind": "clarification",
+      "chars": 59379,
+      "plans": 3
+    },
+    {
+      "id": "131",
+      "domain": "calendar",
+      "kind": "clarification",
+      "chars": 58833,
+      "plans": 1
+    },
+    {
+      "id": "22",
+      "domain": "search",
+      "kind": "clarification",
+      "chars": 59281,
+      "plans": 2
+    },
+    {
+      "id": "189",
+      "domain": "person",
+      "kind": "multi-domain",
+      "chars": 58740,
+      "plans": 1
+    },
+    {
+      "id": "19",
+      "domain": "life_info",
+      "kind": "clarification",
+      "chars": 59429,
+      "plans": 4
+    },
+    {
+      "id": "48",
+      "domain": "counsel",
+      "kind": "clarification",
+      "chars": 59425,
+      "plans": 3
+    },
+    {
+      "id": "191",
+      "domain": "weather",
+      "kind": "multi-domain",
+      "chars": 58956,
+      "plans": 1
+    },
+    {
+      "id": "61",
+      "domain": "personal_banking",
+      "kind": "clarification",
+      "chars": 59089,
+      "plans": 1
+    },
+    {
+      "id": "211",
+      "domain": "sports",
+      "kind": "clarification",
+      "chars": 58900,
+      "plans": 1
+    },
+    {
+      "id": "65",
+      "domain": "delivery",
+      "kind": "dynamic revision",
+      "chars": 59347,
+      "plans": 2
+    },
+    {
+      "id": "137",
+      "domain": "news",
+      "kind": "multi-domain",
+      "chars": 58871,
+      "plans": 1
+    }
+  ],
+  "dry_run": false
+}

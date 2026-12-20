@@ -1,0 +1,50 @@
+diff --git a/src/utils/config_loader.py b/src/utils/config_loader.py
+index a195841..92cdf0b 100644
+--- a/src/utils/config_loader.py
++++ b/src/utils/config_loader.py
+@@ -47,6 +47,9 @@ def substitute_env_vars(content: str) -> str:
+ def load_config(config_path: Path) -> Dict[str, Any]:
+     """Load YAML configuration file with environment variable substitution and overrides."""
+     try:
++        # The runner supplies a complete snapshot, never interpolate credentials.
++        if Path(config_path).name == 'openrouter-run.json':
++            return json.loads(Path(config_path).read_text())
+         # Load .env file first
+         load_dotenv()
+ 
+diff --git a/src/utils/evaluation/eval_utils.py b/src/utils/evaluation/eval_utils.py
+index 91a7f3b..a7460c4 100644
+--- a/src/utils/evaluation/eval_utils.py
++++ b/src/utils/evaluation/eval_utils.py
+@@ -631,6 +631,8 @@ async def _call_llm(
+     max_retries: int = 3
+ ) -> Dict:
+     """Make API call to LLM with retry logic using ModelFactory."""
++    if getattr(model, 'handles_retries', False):
++        max_retries = 1
+         
+     for attempt in range(max_retries):
+         try:            
+diff --git a/src/utils/model_factory.py b/src/utils/model_factory.py
+index 0eef524..5694e88 100644
+--- a/src/utils/model_factory.py
++++ b/src/utils/model_factory.py
+@@ -22,7 +22,7 @@ def _detect_provider(llm_config: Dict[str, Any]) -> str:
+     """
+     provider = llm_config.get("provider", "").lower()
+ 
+-    if provider in ("gemini", "claude", "openai", "bedrock", "opensource"):
++    if provider in ("gemini", "claude", "openai", "bedrock", "opensource", "openrouter"):
+         return provider
+ 
+     # Auto-detect from config
+@@ -52,6 +52,9 @@ def _create_model_instance(
+     api_key = llm_config.get("api_key", "")
+     temperature = llm_config.get("temperature", 0.2)
+ 
++    if provider == "openrouter":
++        from openrouter_provider import Router
++        return Router(llm_config, token_callback)
+     if provider == "gemini":
+         model = GeminiModel(
+             model_name=model_name,

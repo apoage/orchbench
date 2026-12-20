@@ -6,8 +6,5 @@
 .venv/
 __pycache__/
 *.pyc
-# raw published-bench runs (transcripts, catalog caches) stay out; reports stay in
-orchestrationbench/data/results/*/[0-9]*/
-orchestrationbench/data/results/*/models.json
-orchestrationbench/data/results/*.out
+# raw conversation logs stay out; the result files stay in
 results/agy/*/*.stream.jsonl
