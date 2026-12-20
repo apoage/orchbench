@@ -4,7 +4,8 @@ Measurements of models as ORCHESTRATORS: decision quality, tool calling and cons
 plus the published OrchestrationBench (Kakao, ICLR 2026) run on today's models. Built 2026-12-19/20 by worker lanes
 of the `orchkit` orch (GPT-6.3 Astra and Claude Sonnet builders, GLM-5.4 reviews) and run for real by the hermes lead.
 
-The full write-up with every table, caveat and raw-file path is `docs/FINDINGS-2026-12-20.md`.
+The full write-up with every table, caveat and raw-file path is `docs/FINDINGS-2026-12-20.md`. The publishable
+article is `docs/ARTICLE.md` ("What makes a model a good orchestrator?").
 
 ## What is here
 
