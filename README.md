@@ -14,6 +14,7 @@ The full write-up with every table, caveat and raw-file path is `docs/FINDINGS-2
 | `claude-cli/` | the same situations through the Claude Code CLI with the bench tools as a stdio MCP server | Claude subscription |
 | `hermes-harness/` | the same behind a Hermes one-shot session (`-t bench`: only the bench tools) | Codex subscription |
 | `agy-harness/` | the same through the agy CLI in print mode (session-local plugin MCP) | Gemini plan |
+| `decision-bench/` | the decision points alone as typed single decisions: watcher gate, hand-back triage, failure class, cost class, lead's first action; runners for Jev (Decisions API), a Hermes one-shot LLM and plain agy | OpenRouter Decisions API, zai, Gemini plan |
 | `orchestrationbench/` | the published benchmark, vendored (`kakao/OrchestrationBench` f3596da, Apache-2.0, LICENSE and NOTICE kept) plus `config/openrouter.yaml`, `openrouter_provider.py`, `orch_kit_run.py` (sampler, judge argument, report); see `ORCH-KIT.md` there | raw API |
 | `results/` | the real run records: API logs (`*.jsonl`, per-call `*.calls.jsonl`), CLI and Hermes result files, agy logs, published-bench reports | |
 | `tools/` | the lead's wrappers: run, trace, aggregate, consumption tables, catalog lookups | |
@@ -32,8 +33,9 @@ The full write-up with every table, caveat and raw-file path is `docs/FINDINGS-2
   95.3; Mistral Large 4 83.4 / 92.3; GLM-5.4 79.9 / 83.4; DeepSeek V4.1 Flash 75.9 / 85.3. Published frontier for
   comparison: Opus 4.7 83.4 / 80.4.
 - More thinking does not make a better lead: Helium at low, medium and high decide the same; xHigh lost a situation.
-- Jev (TypeSafe, a System One decision model on the OpenRouter Decisions API): a candidate for the decision points of
-  an orchestrator (gate, triage, routing). Measured separately; see FINDINGS.
+- Jev (TypeSafe, a System One decision model on the OpenRouter Decisions API): perfect on hand-back triage,
+  failure class and cost class (24 of 24 each, $0.0023 for 114 decisions, 0.26 s), weaker on the watcher gate (19 of
+  24, failing toward sleep) where Gemini Helium at low effort through agy scores 22 of 24. See FINDINGS section 3.
 
 ## Rules of the owner that bind these benches
 
