@@ -6,7 +6,7 @@ Made 2026-12-19/20 on one machine, on real runs. Harnesses built by worker lanes
 builders, GLM-5.4 reviews); every run was made by the lead.
 
 The full write-up with every table, caveat and file path is `docs/FINDINGS-2026-12-20.md`. The article is
-`docs/ARTICLE.md`.
+`docs/ARTICLE.md`. Everything measured about the typed decision model is collected in `results/jev/README.md`.
 
 ## What we measured and how
 
@@ -179,7 +179,8 @@ subscription paths were measured on the owner's plans, not on the API.
 |---|---|
 | `lead-bench/` | the nine situations, ten deterministic tools, the checker |
 | `claude-cli/`, `hermes-harness/`, `agy-harness/` | the same bench behind a subscription CLI |
-| `decision-bench/` | the typed decision points; `jev-wiring/` is the tool as installed in our kit |
+| `decision-bench/` | the typed decision points and the runners for Jev, a Hermes one-shot LLM and plain agy; `jev-wiring/` is the tool as installed in our kit; `README.md` explains the five points |
+| **`results/jev/`** | **every Jev measurement**: the synthetic decision bench, the criteria variants on real hand-backs, the 635-file validation across repos, the installed tool's smoke lines; `README.md` reads them in order |
 | `orchestrationbench-integration/` | our runner, provider and nine-line patch for the published benchmark; how to reproduce |
 | `results/` | the real run records: API logs with per-call consumption, CLI and Hermes results, agy logs, published-bench reports, the decision bench |
 | `tools/` | run, trace and aggregate wrappers |

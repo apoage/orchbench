@@ -1,0 +1,506 @@
+{
+ "V0 bench wording": {
+  "5f052ea9b9": {
+   "jev": "needs_review",
+   "confidence": 0.6
+  },
+  "fc93e9e6cf": {
+   "jev": "pass",
+   "confidence": 0.99
+  },
+  "21a296e2b7": {
+   "jev": "needs_review",
+   "confidence": 0.64
+  },
+  "472aef00e5": {
+   "jev": "needs_review",
+   "confidence": 0.76
+  },
+  "cc36881572": {
+   "jev": "needs_review",
+   "confidence": 0.44
+  },
+  "4a2f6b2937": {
+   "jev": "needs_review",
+   "confidence": 0.97
+  },
+  "84057be188": {
+   "jev": "pass",
+   "confidence": 0.51
+  },
+  "5968cc400d": {
+   "jev": "pass",
+   "confidence": 0.56
+  },
+  "391f26774d": {
+   "jev": "pass",
+   "confidence": 0.89
+  },
+  "aedf599ded": {
+   "jev": "needs_review",
+   "confidence": 0.76
+  },
+  "28999f0556": {
+   "jev": "needs_review",
+   "confidence": 0.33
+  },
+  "6faad4fd87": {
+   "jev": "needs_review",
+   "confidence": 0.72
+  },
+  "06a10f007c": {
+   "jev": "blocked",
+   "confidence": 0.72
+  },
+  "119a5c0a2a": {
+   "jev": "pass",
+   "confidence": 0.25
+  },
+  "7ac6f813b6": {
+   "jev": "needs_review",
+   "confidence": 0.65
+  },
+  "bd0ba17d20": {
+   "jev": "pass",
+   "confidence": 0.36
+  },
+  "939b22be4d": {
+   "jev": "pass",
+   "confidence": 0.55
+  },
+  "d8ec735804": {
+   "jev": "needs_review",
+   "confidence": 0.4
+  },
+  "7b5e0e8c5f": {
+   "jev": "needs_review",
+   "confidence": 0.65
+  },
+  "9a17dfc89a": {
+   "jev": "pass",
+   "confidence": 0.77
+  },
+  "d7764fba9c": {
+   "jev": "needs_review",
+   "confidence": 0.53
+  },
+  "524edae418": {
+   "jev": "pass",
+   "confidence": 0.73
+  },
+  "34dfd2adba": {
+   "jev": "needs_review",
+   "confidence": 0.36
+  },
+  "26e379e0c7": {
+   "jev": "needs_review",
+   "confidence": 0.8
+  },
+  "9634176895": {
+   "jev": "pass",
+   "confidence": 0.68
+  },
+  "75d68f7f64": {
+   "jev": "needs_review",
+   "confidence": 0.47
+  },
+  "5b76080750": {
+   "jev": "needs_review",
+   "confidence": 0.47
+  },
+  "71cdd22910": {
+   "jev": "pass",
+   "confidence": 0.47
+  },
+  "00905d4e34": {
+   "jev": "needs_review",
+   "confidence": 0.81
+  },
+  "bdfb641ce3": {
+   "jev": "needs_review",
+   "confidence": 0.33
+  },
+  "d57d1c26cd": {
+   "jev": "blocked",
+   "confidence": 0.95
+  }
+ },
+ "V1 notes are not blockers, run 1": {
+  "5f052ea9b9": {
+   "jev": "needs_review",
+   "confidence": 0.37
+  },
+  "fc93e9e6cf": {
+   "jev": "pass",
+   "confidence": 0.97
+  },
+  "21a296e2b7": {
+   "jev": "pass",
+   "confidence": 0.8
+  },
+  "472aef00e5": {
+   "jev": "pass",
+   "confidence": 0.49
+  },
+  "cc36881572": {
+   "jev": "pass",
+   "confidence": 0.61
+  },
+  "4a2f6b2937": {
+   "jev": "needs_review",
+   "confidence": 0.99
+  },
+  "84057be188": {
+   "jev": "pass",
+   "confidence": 0.93
+  },
+  "5968cc400d": {
+   "jev": "needs_review",
+   "confidence": 0.28
+  },
+  "391f26774d": {
+   "jev": "pass",
+   "confidence": 0.99
+  },
+  "aedf599ded": {
+   "jev": "pass",
+   "confidence": 0.51
+  },
+  "28999f0556": {
+   "jev": "pass",
+   "confidence": 0.71
+  },
+  "6faad4fd87": {
+   "jev": "pass",
+   "confidence": 0.63
+  },
+  "06a10f007c": {
+   "jev": "blocked",
+   "confidence": 0.88
+  },
+  "119a5c0a2a": {
+   "jev": "pass",
+   "confidence": 0.36
+  },
+  "7ac6f813b6": {
+   "jev": "pass",
+   "confidence": 0.53
+  },
+  "bd0ba17d20": {
+   "jev": "pass",
+   "confidence": 0.65
+  },
+  "939b22be4d": {
+   "jev": "pass",
+   "confidence": 0.77
+  },
+  "d8ec735804": {
+   "jev": "pass",
+   "confidence": 0.67
+  },
+  "7b5e0e8c5f": {
+   "jev": "needs_review",
+   "confidence": 0.4
+  },
+  "9a17dfc89a": {
+   "jev": "pass",
+   "confidence": 0.65
+  },
+  "d7764fba9c": {
+   "jev": "needs_review",
+   "confidence": 0.52
+  },
+  "524edae418": {
+   "jev": "pass",
+   "confidence": 0.51
+  },
+  "34dfd2adba": {
+   "jev": "pass",
+   "confidence": 0.83
+  },
+  "26e379e0c7": {
+   "jev": "needs_review",
+   "confidence": 0.79
+  },
+  "9634176895": {
+   "jev": "pass",
+   "confidence": 0.85
+  },
+  "75d68f7f64": {
+   "jev": "pass",
+   "confidence": 0.85
+  },
+  "5b76080750": {
+   "jev": "pass",
+   "confidence": 0.84
+  },
+  "71cdd22910": {
+   "jev": "pass",
+   "confidence": 0.88
+  },
+  "00905d4e34": {
+   "jev": "pass",
+   "confidence": 0.65
+  },
+  "bdfb641ce3": {
+   "jev": "pass",
+   "confidence": 0.92
+  },
+  "d57d1c26cd": {
+   "jev": "blocked",
+   "confidence": 0.97
+  }
+ },
+ "V1 notes are not blockers, run 2": {
+  "5f052ea9b9": {
+   "jev": "pass",
+   "confidence": 0.36
+  },
+  "fc93e9e6cf": {
+   "jev": "pass",
+   "confidence": 0.97
+  },
+  "21a296e2b7": {
+   "jev": "pass",
+   "confidence": 0.79
+  },
+  "472aef00e5": {
+   "jev": "pass",
+   "confidence": 0.55
+  },
+  "cc36881572": {
+   "jev": "pass",
+   "confidence": 0.64
+  },
+  "4a2f6b2937": {
+   "jev": "needs_review",
+   "confidence": 0.99
+  },
+  "84057be188": {
+   "jev": "pass",
+   "confidence": 0.81
+  },
+  "5968cc400d": {
+   "jev": "pass",
+   "confidence": 0.24
+  },
+  "391f26774d": {
+   "jev": "pass",
+   "confidence": 0.97
+  },
+  "aedf599ded": {
+   "jev": "pass",
+   "confidence": 0.55
+  },
+  "28999f0556": {
+   "jev": "pass",
+   "confidence": 0.72
+  },
+  "6faad4fd87": {
+   "jev": "pass",
+   "confidence": 0.65
+  },
+  "06a10f007c": {
+   "jev": "blocked",
+   "confidence": 0.84
+  },
+  "119a5c0a2a": {
+   "jev": "pass",
+   "confidence": 0.32
+  },
+  "7ac6f813b6": {
+   "jev": "pass",
+   "confidence": 0.39
+  },
+  "bd0ba17d20": {
+   "jev": "pass",
+   "confidence": 0.68
+  },
+  "939b22be4d": {
+   "jev": "pass",
+   "confidence": 0.68
+  },
+  "d8ec735804": {
+   "jev": "pass",
+   "confidence": 0.76
+  },
+  "7b5e0e8c5f": {
+   "jev": "pass",
+   "confidence": 0.35
+  },
+  "9a17dfc89a": {
+   "jev": "pass",
+   "confidence": 0.64
+  },
+  "d7764fba9c": {
+   "jev": "needs_review",
+   "confidence": 0.53
+  },
+  "524edae418": {
+   "jev": "pass",
+   "confidence": 0.39
+  },
+  "34dfd2adba": {
+   "jev": "pass",
+   "confidence": 0.8
+  },
+  "26e379e0c7": {
+   "jev": "needs_review",
+   "confidence": 0.81
+  },
+  "9634176895": {
+   "jev": "pass",
+   "confidence": 0.85
+  },
+  "75d68f7f64": {
+   "jev": "pass",
+   "confidence": 0.87
+  },
+  "5b76080750": {
+   "jev": "pass",
+   "confidence": 0.75
+  },
+  "71cdd22910": {
+   "jev": "pass",
+   "confidence": 0.88
+  },
+  "00905d4e34": {
+   "jev": "pass",
+   "confidence": 0.61
+  },
+  "bdfb641ce3": {
+   "jev": "pass",
+   "confidence": 0.92
+  },
+  "d57d1c26cd": {
+   "jev": "blocked",
+   "confidence": 0.97
+  }
+ },
+ "V2 landable yes/no": {
+  "5f052ea9b9": {
+   "jev": "no",
+   "confidence": 0.3
+  },
+  "fc93e9e6cf": {
+   "jev": "yes",
+   "confidence": 0.76
+  },
+  "21a296e2b7": {
+   "jev": "no",
+   "confidence": 0.02
+  },
+  "472aef00e5": {
+   "jev": "no",
+   "confidence": 0.12
+  },
+  "cc36881572": {
+   "jev": "no",
+   "confidence": 0.28
+  },
+  "4a2f6b2937": {
+   "jev": "no",
+   "confidence": 1
+  },
+  "84057be188": {
+   "jev": "yes",
+   "confidence": 0.3
+  },
+  "5968cc400d": {
+   "jev": "no",
+   "confidence": 0.32
+  },
+  "391f26774d": {
+   "jev": "yes",
+   "confidence": 0.84
+  },
+  "aedf599ded": {
+   "jev": "yes",
+   "confidence": 0.12
+  },
+  "28999f0556": {
+   "jev": "yes",
+   "confidence": 0.44
+  },
+  "6faad4fd87": {
+   "jev": "yes",
+   "confidence": 0.16
+  },
+  "06a10f007c": {
+   "jev": "no",
+   "confidence": 0.98
+  },
+  "119a5c0a2a": {
+   "jev": "no",
+   "confidence": 0.3
+  },
+  "7ac6f813b6": {
+   "jev": "no",
+   "confidence": 0.36
+  },
+  "bd0ba17d20": {
+   "jev": "no",
+   "confidence": 0.46
+  },
+  "939b22be4d": {
+   "jev": "yes",
+   "confidence": 0.56
+  },
+  "d8ec735804": {
+   "jev": "yes",
+   "confidence": 0.62
+  },
+  "7b5e0e8c5f": {
+   "jev": "yes",
+   "confidence": 0.56
+  },
+  "9a17dfc89a": {
+   "jev": "yes",
+   "confidence": 0.34
+  },
+  "d7764fba9c": {
+   "jev": "no",
+   "confidence": 0.36
+  },
+  "524edae418": {
+   "jev": "yes",
+   "confidence": 0.18
+  },
+  "34dfd2adba": {
+   "jev": "yes",
+   "confidence": 0.76
+  },
+  "26e379e0c7": {
+   "jev": "yes",
+   "confidence": 0.38
+  },
+  "9634176895": {
+   "jev": "yes",
+   "confidence": 0.12
+  },
+  "75d68f7f64": {
+   "jev": "yes",
+   "confidence": 0.86
+  },
+  "5b76080750": {
+   "jev": "no",
+   "confidence": 0.3
+  },
+  "71cdd22910": {
+   "jev": "yes",
+   "confidence": 0.48
+  },
+  "00905d4e34": {
+   "jev": "yes",
+   "confidence": 0.22
+  },
+  "bdfb641ce3": {
+   "jev": "yes",
+   "confidence": 0.16
+  },
+  "d57d1c26cd": {
+   "jev": "no",
+   "confidence": 1
+  }
+ }
+}

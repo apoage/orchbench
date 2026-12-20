@@ -1,0 +1,5 @@
+# JEV triage KIT10B hand-back: pass p=0.870 runner_up=needs_review cost=0.000078
+# JEV triage REV-KIT10B hand-back: pass p=0.680 runner_up=needs_review cost=0.000164
+# JEV failure KIT10B hand-back: none p=0.810 runner_up=context_pollution cost=0.000076
+# JEV cost KIT10B brief: cheap p=0.560 runner_up=medium cost=0.000028
+# 2026-12-20 14:52, from the installed kit (jev.sh 8dcb6079e3e9, jev.py 6347c776c9f6), real calls, exit 0
