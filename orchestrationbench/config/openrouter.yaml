@@ -1,0 +1,8 @@
+{
+  "provider": "openrouter",
+  "base_url": "https://openrouter.ai/api/v1",
+  "temperature": 0.2,
+  "reasoning_effort": null,
+  "efforts": {"gpt-6.3-astra": "medium"},
+  "judge": "z-ai/glm-5.4"
+}
