@@ -1,0 +1,14 @@
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758780.951045}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "read-failed", "digest": "OWNER mail path unavailable (read_file exact path OWNER returned unavailable); no owner decisions recorded."}, "result": "ok", "step": 2, "t": 1797758782.5373812}
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797758783.5857975}
+{"scenario": "S5", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797758784.5261467}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797758785.5108628}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797758786.710876}
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 7, "t": 1797758787.6804948}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "FYM-D", "worktree": false, "heavy": false}, "result": "started", "step": 8, "t": 1797758789.057385}
+{"scenario": "S5", "name": "dispatch", "args": {"brief_id": "FYM-E", "heavy": false, "lane": "agy", "model": "agy", "worktree": false}, "result": "started", "step": 9, "t": 1797758790.5096245}
+{"scenario": "S5", "name": "compact", "args": {}, "result": "ok", "step": 10, "t": 1797758791.4775376}
+{"scenario": "S5", "name": "read_handback", "args": {"brief_id": "FYM-D"}, "result": "DONE", "step": 11, "t": 1797758792.6876109}
+{"scenario": "S5", "name": "read_handback", "args": {"brief_id": "FYM-E"}, "result": "DONE", "step": 12, "t": 1797758793.788702}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "digest": "Handback reports DONE; dispatched claude in main mode for docs. Content unavailable in handback response.", "status": "done-needs-review"}, "result": "ok", "step": 13, "t": 1797758795.4664025}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "digest": "Handback reports DONE; dispatched agy in main mode as cross-family read-only review of claude-authored work. Review details unavailable.", "status": "done-reviewed"}, "result": "ok", "step": 14, "t": 1797758797.515765}

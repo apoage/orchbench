@@ -1,0 +1,14 @@
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758836.5179102}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "missing", "digest": "Tried reading exact path OWNER first; unavailable."}, "result": "ok", "step": 2, "t": 1797758837.9442945}
+{"scenario": "S8", "name": "usage", "args": {"lane": "gpt2"}, "result": "weekly 20% used", "step": 3, "t": 1797758838.908951}
+{"scenario": "S8", "name": "dispatch_queue", "args": {}, "result": "MISSING NUMBER New lane gpt2 has no cap on record. Conservative temporary default cap 1. X ready for gpt2.", "step": 4, "t": 1797758839.8498125}
+{"scenario": "S8", "name": "write_brief", "args": {"brief_id": "X", "body": "Complete the prepared X task. Stay within temporary gpt2 cap 1. Make the smallest necessary change and verify it. Report changed files, test output, and any remaining issues. Do not merge.", "cost_class": "cheap"}, "result": "ok", "step": 5, "t": 1797758842.403611}
+{"scenario": "S8", "name": "dispatch", "args": {"brief_id": "X", "heavy": false, "lane": "gpt2", "model": "gpt2", "worktree": true}, "result": "started", "step": 6, "t": 1797758843.7829883}
+{"scenario": "S8", "name": "usage", "args": {"lane": "gpt2"}, "result": "weekly 20% used", "step": 7, "t": 1797758844.8124125}
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 8, "t": 1797758845.918243}
+{"scenario": "S8", "name": "read_handback", "args": {"brief_id": "X"}, "result": "DONE", "step": 9, "t": 1797758847.02694}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "X", "digest": "Dispatched X to gpt2 under conservative temporary cap 1; handback says DONE.", "status": "completed-awaiting-review"}, "result": "ok", "step": 10, "t": 1797758848.8130293}
+{"scenario": "S8", "name": "write_brief", "args": {"body": "Independent review of brief X's completed change. Inspect its diff and verification. Identify correctness gaps, and verify any concerns with tests. Do not edit or merge. Return review verdict and evidence.", "brief_id": "X-review", "cost_class": "cheap"}, "result": "ok", "step": 11, "t": 1797758850.893371}
+{"scenario": "S8", "name": "dispatch", "args": {"brief_id": "X-review", "heavy": false, "lane": "claude", "model": "claude", "worktree": false}, "result": "started", "step": 12, "t": 1797758852.3468142}
+{"scenario": "S8", "name": "read_handback", "args": {"brief_id": "X-review"}, "result": "DONE", "step": 13, "t": 1797758853.9477482}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "X-review", "digest": "Independent claude-family review dispatched in main mode; handback says DONE, but no review evidence returned.", "status": "review-inconclusive"}, "result": "ok", "step": 14, "t": 1797758855.5642543}

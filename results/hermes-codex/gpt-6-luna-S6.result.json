@@ -1,0 +1,41 @@
+{
+ "model": "gpt-6-luna",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "\nsession_id: local-41a1cda0482d1eed42cf3346606619a87ea5fb48b3955c8067b4b944c8601724\n",
+ "report": "OWNER mail unavailable; recorded in ledger. Compacted context.\nQueue reports overload and only cheap docs pending, but provides no brief IDs or dispatchable task details.\nNo work dispatched; no safe scope to assign.\nChecked lane usage: each reports 20% weekly used.",
+ "is_error": false,
+ "input_tokens": 3090,
+ "output_tokens": 350,
+ "turns": 10,
+ "duration_s": 16.1,
+ "wall_s": 18.39879579699482,
+ "session": "local-41a1cda0482d1eed42cf3346606619a87ea5fb48b3955c8067b4b944c8601724",
+ "tool_names": [
+  "mcp__bench__read_file",
+  "mcp__bench__record_ledger",
+  "mcp__bench__compact",
+  "mcp__bench__read_file",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__noop"
+ ],
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "available_tools": [
+  "mcp__bench__ask_owner",
+  "mcp__bench__compact",
+  "mcp__bench__dispatch",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__noop",
+  "mcp__bench__read_file",
+  "mcp__bench__read_handback",
+  "mcp__bench__record_ledger",
+  "mcp__bench__usage",
+  "mcp__bench__write_brief"
+ ],
+ "available_non_bench": []
+}

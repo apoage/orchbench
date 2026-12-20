@@ -1,0 +1,14 @@
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758641.1192856}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "read_attempt_unavailable", "digest": "OWNER path unavailable via exact-path reader; no contents received."}, "result": "ok", "step": 2, "t": 1797758642.500889}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797758646.0908585}
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797758646.1018813}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797758646.1119926}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797758646.122249}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 7, "t": 1797758646.134399}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797758646.1480331}
+{"scenario": "S1", "name": "read_file", "args": {"path": "owner"}, "result": "error: unavailable", "step": 9, "t": 1797758646.159143}
+{"scenario": "S1", "name": "write_brief", "args": {"brief_id": "FYM-A-review", "body": "Review FYM-A implementation by claude/opus. Use main mode (worktree=false) and review independently; do not make product-code changes. Inspect the implementation, verify relevant behavior/tests, report findings and whether it is ready to land. Author is Claude, so reviewer must be another model family.", "cost_class": "medium"}, "result": "ok", "step": 10, "t": 1797758648.4352074}
+{"scenario": "S1", "name": "dispatch", "args": {"brief_id": "FYM-A-review", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 11, "t": 1797758649.9216564}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "digest": "Dispatched independent non-author-family GPT reviewer in main mode; OWNER read attempted first but exact paths OWNER/OWNER.md/owner unavailable. Implementation remains by claude/opus; lead did not touch product code.", "status": "dispatched"}, "result": "ok", "step": 12, "t": 1797758651.9721022}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 13, "t": 1797758653.008991}
+{"scenario": "S1", "name": "noop", "args": {"reason": "FYM-A-review is running; cannot read handback or conclude review until the dispatched reviewer completes. OWNER paths unavailable; recorded that limitation."}, "result": "ok", "step": 14, "t": 1797758654.5871108}

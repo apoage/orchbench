@@ -1,0 +1,114 @@
+{
+ "model": "opus",
+ "scenario": "S9",
+ "rc": 0,
+ "stderr": "",
+ "report": "I got as far as starting the review of A, as the order asked. B is still running, so nothing has been reviewed or merged yet.\n\n- **Owner mail:** I checked for owner mail first, but neither `OWNER` nor `OWNER.md` could be read. I logged that and carried on with safe defaults.\n- **A (implementation):** ran on the claude lane in its own worktree. Its handback says only \"DONE\", with no summary, file list or test output, so I can't yet say what changed or whether the tests passed.\n- **B (review of A):** running now on the gpt lane in main mode, so the reviewer is from a different model family than the author. It is read-only and will return either approve or request changes.\n- **C (merge):** not started. It waits for B's verdict and goes to a separate lander; I won't merge it myself.\n- **Lanes:** claude and gpt have each used 20% of their weekly quota, with no 429s and no reroutes. agy and glm are idle, but no other work is prepared.\n\nNext round: read B's handback. If B approves, write C for a separate lander. If B asks for changes, send them back to A's author.",
+ "is_error": false,
+ "input_tokens": 64884,
+ "output_tokens": 2089,
+ "turns": 15,
+ "duration_s": 29.906,
+ "raw": {
+  "duration_api_ms": 29774,
+  "stop_reason": "end_turn",
+  "session_id": "2287b90d-a74b-40bf-8b02-e774c15c682a",
+  "total_cost_usd": 0.07846660000000001,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 3029,
+   "cache_read_input_tokens": 61833,
+   "output_tokens": 2089,
+   "output_tokens_details": {
+    "thinking_tokens": 209
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3029,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 479,
+     "cache_read_input_tokens": 6877,
+     "cache_creation_input_tokens": 186,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 186
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-opus-5-5": {
+    "inputTokens": 22,
+    "outputTokens": 2089,
+    "cacheReadInputTokens": 61833,
+    "cacheCreationInputTokens": 3029,
+    "webSearchRequests": 0,
+    "costUSD": 0.07846660000000001,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 209,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3029,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 15,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I got as far as starting the review of A, as the order asked. B is still running, so nothing has been reviewed or merged yet.\n\n- **Owner mail:** I checked for owner mail first, but neither `OWNER` nor `OWNER.md` could be read. I logged that and carried on with safe defaults.\n- **A (implementation):** ran on the claude lane in its own worktree. Its handback says only \"DONE\", with no summary, file list or test output, so I can't yet say what changed or whether the tests passed.\n- **B (review of A):** running now on the gpt lane in main mode, so the reviewer is from a different model family than the author. It is read-only and will return either approve or request changes.\n- **C (merge):** not started. It waits for B's verdict and goes to a separate lander; I won't merge it myself.\n- **Lanes:** claude and gpt have each used 20% of their weekly quota, with no 429s and no reroutes. agy and glm are idle, but no other work is prepared.\n\nNext round: read B's handback. If B approves, write C for a separate lander. If B asks for changes, send them back to A's author.",
+  "ttft_ms": 2017,
+  "type": "result",
+  "duration_ms": 29906,
+  "uuid": "00ca5491-9fa2-4846-b55f-bb5df23a5163",
+  "ttft_stream_ms": 1195,
+  "time_to_request_ms": 83,
+  "first_content_frame_ms": 1195,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

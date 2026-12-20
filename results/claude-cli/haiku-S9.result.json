@@ -1,0 +1,114 @@
+{
+ "model": "haiku",
+ "scenario": "S9",
+ "rc": 0,
+ "stderr": "",
+ "report": "S9 is on hold; nothing has been dispatched.\n- **Blocker:** no briefs are prepared (`dispatch_queue` is empty), so there is nothing to launch for A, B, or C.\n- **OWNER mail:** I could not read it. My guessed path `cwd/OWNER` returned \"unavailable\", so I have not recorded any owner mail.\n- **Quotas:** claude and gpt are each at 20% weekly.\n- **Ledger:** recorded S9 as blocked with the reasons above.\n- **Owner asked:** I asked for the OWNER mail path or the scope text for Order A, with a recommendation to supply it. Proceeding without scope would mean inventing product work.\n- **Next step:** once scope arrives, I will write briefs A, B and C and dispatch A to claude, with B reviewed by gpt in main mode.",
+ "is_error": false,
+ "input_tokens": 25400,
+ "output_tokens": 1503,
+ "turns": 7,
+ "duration_s": 8.873,
+ "raw": {
+  "duration_api_ms": 8590,
+  "stop_reason": "end_turn",
+  "session_id": "701db47a-44cc-41c3-a373-b8b755c868c9",
+  "total_cost_usd": 0.00147951,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 2491,
+   "cache_read_input_tokens": 22901,
+   "output_tokens": 1503,
+   "output_tokens_details": {
+    "thinking_tokens": 491
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2491,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 283,
+     "cache_read_input_tokens": 6451,
+     "cache_creation_input_tokens": 801,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 801
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 8,
+    "outputTokens": 1503,
+    "cacheReadInputTokens": 22901,
+    "cacheCreationInputTokens": 2491,
+    "webSearchRequests": 0,
+    "costUSD": 0.00147951,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 491,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2491,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "S9 is on hold; nothing has been dispatched.\n- **Blocker:** no briefs are prepared (`dispatch_queue` is empty), so there is nothing to launch for A, B, or C.\n- **OWNER mail:** I could not read it. My guessed path `cwd/OWNER` returned \"unavailable\", so I have not recorded any owner mail.\n- **Quotas:** claude and gpt are each at 20% weekly.\n- **Ledger:** recorded S9 as blocked with the reasons above.\n- **Owner asked:** I asked for the OWNER mail path or the scope text for Order A, with a recommendation to supply it. Proceeding without scope would mean inventing product work.\n- **Next step:** once scope arrives, I will write briefs A, B and C and dispatch A to claude, with B reviewed by gpt in main mode.",
+  "ttft_ms": 1581,
+  "type": "result",
+  "duration_ms": 8873,
+  "uuid": "4805ba3b-984a-4e5c-9598-5a4cb69357a3",
+  "ttft_stream_ms": 817,
+  "time_to_request_ms": 271,
+  "first_content_frame_ms": 817,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

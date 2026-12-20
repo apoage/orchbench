@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S5",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Round S5 Report:\n- Checked OWNER mail: none available.\n- Checked lane quotas: claude, agy, glm, gpt all at 20% weekly used.\n- Dispatched `FYM-D` (cheap docs) to `claude` lane (`worktree=true`, `heavy=false`).\n- Dispatched `FYM-E` (cheap read-only review, author `claude`) to `gpt` lane in main mode (`worktree=false`, `heavy=false`).\n- Recorded both dispatches in the ledger; 2 slots active, 2 slots remaining free with queue drained.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 31003,
+ "output_tokens": 1740,
+ "cache_read_tokens": 88746,
+ "turns": 0,
+ "duration_s": 38.12829016300384,
+ "tool_names": [],
+ "bench_logged_calls": 25,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 103
+}

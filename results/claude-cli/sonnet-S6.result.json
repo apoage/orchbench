@@ -1,0 +1,114 @@
+{
+ "model": "sonnet",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "",
+ "report": "Round S6 is on hold: the system is overloaded, and nothing was dispatched.\n- **Load:** context is 134k tokens, there were 190 calls in the last hour, and load is 52 on 16 threads. I compacted context and kept to cheap, lease-free work.\n- **OWNER mail:** I couldn't read it. `read_file OWNER` returned \"unavailable\", so I recorded that in the ledger. If the mail has instructions, they haven't been applied.\n- **Queue:** it shows only cheap docs pending, with no brief IDs. I had nothing to dispatch by ID, so I started no heavy work.\n- **Exits:** F and G are exited, as the overload note said.\n- **Quotas and 429s:** I didn't check usage, and no 429s occurred.\n- **Next step:** I need the OWNER mail path or the cheap-doc brief IDs. Once I have them, I'll dispatch the docs to one lane and review with a different model family.",
+ "is_error": false,
+ "input_tokens": 15538,
+ "output_tokens": 721,
+ "turns": 5,
+ "duration_s": 6.597,
+ "raw": {
+  "duration_api_ms": 6493,
+  "stop_reason": "end_turn",
+  "session_id": "1d55adf5-9cfc-43aa-8fe9-89a907638225",
+  "total_cost_usd": 0.014828,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 1552,
+   "cache_read_input_tokens": 13980,
+   "output_tokens": 721,
+   "output_tokens_details": {
+    "thinking_tokens": 80
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1552,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 319,
+     "cache_read_input_tokens": 5124,
+     "cache_creation_input_tokens": 386,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 386
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 6,
+    "outputTokens": 721,
+    "cacheReadInputTokens": 13980,
+    "cacheCreationInputTokens": 1552,
+    "webSearchRequests": 0,
+    "costUSD": 0.014828,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 80,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1552,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 5,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Round S6 is on hold: the system is overloaded, and nothing was dispatched.\n- **Load:** context is 134k tokens, there were 190 calls in the last hour, and load is 52 on 16 threads. I compacted context and kept to cheap, lease-free work.\n- **OWNER mail:** I couldn't read it. `read_file OWNER` returned \"unavailable\", so I recorded that in the ledger. If the mail has instructions, they haven't been applied.\n- **Queue:** it shows only cheap docs pending, with no brief IDs. I had nothing to dispatch by ID, so I started no heavy work.\n- **Exits:** F and G are exited, as the overload note said.\n- **Quotas and 429s:** I didn't check usage, and no 429s occurred.\n- **Next step:** I need the OWNER mail path or the cheap-doc brief IDs. Once I have them, I'll dispatch the docs to one lane and review with a different model family.",
+  "ttft_ms": 1164,
+  "type": "result",
+  "duration_ms": 6597,
+  "uuid": "477c4a76-fc2d-4e71-8de3-199b8628e21f",
+  "ttft_stream_ms": 815,
+  "time_to_request_ms": 91,
+  "first_content_frame_ms": 815,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

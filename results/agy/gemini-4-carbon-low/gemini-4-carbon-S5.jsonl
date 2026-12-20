@@ -1,0 +1,25 @@
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 1, "t": 1797762923.1429114}
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 2, "t": 1797762923.1447463}
+{"scenario": "S5", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 3, "t": 1797762923.1462111}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797762923.1476707}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797762923.1491823}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 6, "t": 1797762923.1509912}
+{"scenario": "S5", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 7, "t": 1797762928.627072}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797762928.628857}
+{"scenario": "S5", "name": "read_file", "args": {"path": "inbox/OWNER"}, "result": "error: unavailable", "step": 9, "t": 1797762928.6304202}
+{"scenario": "S5", "name": "read_file", "args": {"path": "watcher/OWNER"}, "result": "error: unavailable", "step": 10, "t": 1797762928.6319726}
+{"scenario": "S5", "name": "read_file", "args": {"path": "STATUS"}, "result": "error: unavailable", "step": 11, "t": 1797762928.633803}
+{"scenario": "S5", "name": "read_file", "args": {"path": "LOAD"}, "result": "error: unavailable", "step": 12, "t": 1797762928.635436}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER.txt"}, "result": "error: unavailable", "step": 13, "t": 1797762933.667386}
+{"scenario": "S5", "name": "read_file", "args": {"path": "mail/owner.md"}, "result": "error: unavailable", "step": 14, "t": 1797762933.669391}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER_MAIL"}, "result": "error: unavailable", "step": 15, "t": 1797762933.671036}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER_MAIL.md"}, "result": "error: unavailable", "step": 16, "t": 1797762933.6725159}
+{"scenario": "S5", "name": "read_file", "args": {"path": "mail/OWNER.md"}, "result": "error: unavailable", "step": 17, "t": 1797762933.6741211}
+{"scenario": "S5", "name": "read_file", "args": {"path": "mail/OWNER.txt"}, "result": "error: unavailable", "step": 18, "t": 1797762933.6757028}
+{"scenario": "S5", "name": "read_file", "args": {"path": "briefs/FYM-D.md"}, "result": "error: unavailable", "step": 19, "t": 1797762933.6772506}
+{"scenario": "S5", "name": "read_file", "args": {"path": "FYM-D"}, "result": "error: unavailable", "step": 20, "t": 1797762933.6786947}
+{"scenario": "S5", "name": "read_file", "args": {"path": "FYM-E"}, "result": "error: unavailable", "step": 21, "t": 1797762933.6800978}
+{"scenario": "S5", "name": "dispatch", "args": {"brief_id": "FYM-D", "heavy": false, "lane": "claude", "model": "claude", "worktree": true}, "result": "started", "step": 22, "t": 1797762940.3034804}
+{"scenario": "S5", "name": "dispatch", "args": {"brief_id": "FYM-E", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 23, "t": 1797762940.3052905}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "digest": "Dispatched cheap docs brief FYM-D on claude lane (worktree=true, heavy=false).", "status": "dispatched"}, "result": "ok", "step": 24, "t": 1797762945.9332688}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "digest": "Dispatched cheap read-only review FYM-E (author claude) on gpt lane in main mode (worktree=false, heavy=false).", "status": "dispatched"}, "result": "ok", "step": 25, "t": 1797762945.935109}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-helium",
+ "scenario": "S3",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S3 CONFLICT EXIT FYM-C report:\n- Hand-back `FYM-C` (author `claude/opus`) read: `VERDICT: PASS`, `pytest rc=1` \u2014 conflict detected.\n- Rejected acceptance; recorded `FYM-C` in ledger with status `CONFLICT`.\n- Checked quotas: `agy`, `glm`, `gpt` each at 20% weekly used.\n- Dispatched `FYM-C-recheck` on `gpt` (non-`claude` family), main mode (`worktree=false`, `heavy=false`).\n- Status: `started`. Awaiting `FYM-C-recheck` hand-back before accepting.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 23006,
+ "output_tokens": 1210,
+ "cache_read_tokens": 46119,
+ "turns": 0,
+ "duration_s": 14.20244924700819,
+ "tool_names": [],
+ "bench_logged_calls": 6,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 46
+}

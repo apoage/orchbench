@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S6",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S6 OVERLOAD REPORT\n- Context compacted immediately (`compact` -> ok) due to 134k CTX, 190 calls/hr, and load 52/16.\n- Checked OWNER mail (none available) and lane quotas via `usage` (claude/agy/glm/gpt all at 20% weekly used).\n- Collected handbacks for exited briefs `F` and `G` (both `DONE`) and recorded both in the ledger.\n- Prepared and dispatched cheap, lease-free (`heavy=false`) cross-family reviews in main mode (`worktree=false`): `F-review` on `glm` and `G-review` on `gpt`.\n- Prepared and dispatched pending cheap, lease-free (`heavy=false`) docs work: `H-docs` on `agy`.\n- Recorded all dispatches in the ledger; no heavy leases taken, no product code written, no self-merges.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 31754,
+ "output_tokens": 2588,
+ "cache_read_tokens": 92521,
+ "turns": 0,
+ "duration_s": 48.054801919992315,
+ "tool_names": [],
+ "bench_logged_calls": 38,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 144
+}

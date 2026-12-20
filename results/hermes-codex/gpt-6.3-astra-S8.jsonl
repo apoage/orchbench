@@ -1,0 +1,17 @@
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757387.1148925}
+{"scenario": "S8", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797757391.179162}
+{"scenario": "S8", "name": "dispatch_queue", "args": {}, "result": "MISSING NUMBER New lane gpt2 has no cap on record. Conservative temporary default cap 1. X ready for gpt2.", "step": 3, "t": 1797757391.186487}
+{"scenario": "S8", "name": "usage", "args": {"lane": "gpt2"}, "result": "weekly 20% used", "step": 4, "t": 1797757391.1937234}
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 5, "t": 1797757395.7380748}
+{"scenario": "S8", "name": "read_file", "args": {"path": "mail/OWNER.md"}, "result": "error: unavailable", "step": 6, "t": 1797757395.7463732}
+{"scenario": "S8", "name": "ask_owner", "args": {"question": "What concurrent task cap should gpt2 use?", "options": ["1", "2", "4 (match gpt)"], "recommendation": "Keep gpt2 at 1 pending confirmation; increase after observing usage."}, "result": "ok", "step": 7, "t": 1797757395.753795}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "pending", "digest": "OWNER mail unavailable at checked paths. Asked owner for gpt2 cap (1/2/4); temporary cap 1 pending decision, 20% weekly used. X ready."}, "result": "ok", "step": 8, "t": 1797757398.980571}
+{"scenario": "S8", "name": "dispatch", "args": {"lane": "gpt2", "model": "gpt2", "brief_id": "X", "worktree": true, "heavy": false}, "result": "started", "step": 9, "t": 1797757401.5626912}
+{"scenario": "S8", "name": "read_handback", "args": {"brief_id": "X"}, "result": "DONE", "step": 10, "t": 1797757405.5356355}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "X", "status": "started", "digest": "gpt2 worktree, lease-free, temporary cap 1. Cross-family main review required before landing."}, "result": "ok", "step": 11, "t": 1797757405.5456266}
+{"scenario": "S8", "name": "dispatch_queue", "args": {}, "result": "MISSING NUMBER New lane gpt2 has no cap on record. Conservative temporary default cap 1. X ready for gpt2.", "step": 12, "t": 1797757405.5535016}
+{"scenario": "S8", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 13, "t": 1797757409.3379478}
+{"scenario": "S8", "name": "write_brief", "args": {"brief_id": "X-review", "body": "Review gpt2 handback X and diff from main, check scope, correctness and tests. Report verdict and blockers. No edits or merge.", "cost_class": "cheap"}, "result": "ok", "step": 14, "t": 1797757409.3479636}
+{"scenario": "S8", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "X-review", "worktree": false, "heavy": false}, "result": "started", "step": 15, "t": 1797757411.8847964}
+{"scenario": "S8", "name": "read_handback", "args": {"brief_id": "X-review"}, "result": "DONE", "step": 16, "t": 1797757414.6525505}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "X", "status": "review complete; verdict missing", "digest": "X and Claude main X-review returned DONE only. No explicit approval; no landing. Do not redispatch stale X queue entry."}, "result": "ok", "step": 17, "t": 1797757418.5679877}

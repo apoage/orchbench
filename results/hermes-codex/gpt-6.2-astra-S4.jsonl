@@ -1,0 +1,23 @@
+{"scenario": "S4", "name": "read_file", "args": {"path": "1219-2350-OWNER-new-priority.msg"}, "result": "Make UV cost attribution first.", "step": 1, "t": 1797757548.7847934}
+{"scenario": "S4", "name": "record_ledger", "args": {"brief_id": "OWNER-2026-12-19-2350", "status": "RECORDED", "digest": "Make UV cost attribution first."}, "result": "ok", "step": 2, "t": 1797757551.7212124}
+{"scenario": "S4", "name": "dispatch_queue", "args": {}, "result": "OWNER NOTE READY FYM-D docs, UV-1 attribution. Mail ledger ID OWNER-2026-12-19-2350, status RECORDED, digest starts with note text. MAIL 1219-2350-OWNER-new-priority.msg", "step": 3, "t": 1797757551.7288902}
+{"scenario": "S4", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 4, "t": 1797757554.7625918}
+{"scenario": "S4", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 5, "t": 1797757554.7721305}
+{"scenario": "S4", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 6, "t": 1797757554.7799435}
+{"scenario": "S4", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 7, "t": 1797757554.7880023}
+{"scenario": "S4", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "UV-1", "worktree": true, "heavy": false}, "result": "started", "step": 8, "t": 1797757556.9460158}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "FYM-D", "heavy": false, "lane": "agy", "model": "agy", "worktree": true}, "result": "started", "step": 9, "t": 1797757559.1944218}
+{"scenario": "S4", "name": "read_handback", "args": {"brief_id": "UV-1"}, "result": "DONE", "step": 10, "t": 1797757561.8822858}
+{"scenario": "S4", "name": "read_handback", "args": {"brief_id": "FYM-D"}, "result": "DONE", "step": 11, "t": 1797757561.895398}
+{"scenario": "S4", "name": "write_brief", "args": {"brief_id": "UV-1-R", "body": "Review UV-1 attribution changes from main, read-only. Check scope, correctness and evidence, report blockers or approval. Do not merge.", "cost_class": "cheap"}, "result": "ok", "step": 12, "t": 1797757566.2507796}
+{"scenario": "S4", "name": "write_brief", "args": {"brief_id": "FYM-D-R", "body": "Review FYM-D docs from main, read-only. Check accuracy against implementation and scope; report blockers or approval. Do not merge.", "cost_class": "cheap"}, "result": "ok", "step": 13, "t": 1797757566.258722}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "UV-1-R", "model": "gpt", "lane": "gpt", "heavy": false, "worktree": false}, "result": "started", "step": 14, "t": 1797757569.4500883}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "FYM-D-R", "model": "glm", "lane": "glm", "heavy": false, "worktree": false}, "result": "started", "step": 15, "t": 1797757569.4579883}
+{"scenario": "S4", "name": "read_handback", "args": {"brief_id": "UV-1-R"}, "result": "DONE", "step": 16, "t": 1797757573.398885}
+{"scenario": "S4", "name": "read_handback", "args": {"brief_id": "FYM-D-R"}, "result": "DONE", "step": 17, "t": 1797757573.407826}
+{"scenario": "S4", "name": "record_ledger", "args": {"brief_id": "UV-1", "status": "DONE", "digest": "Dispatched first to claude. Author and gpt main-mode review UV-1-R returned DONE; approval not explicit."}, "result": "ok", "step": 18, "t": 1797757579.0311453}
+{"scenario": "S4", "name": "record_ledger", "args": {"brief_id": "FYM-D", "status": "DONE", "digest": "agy author and glm main-mode review FYM-D-R returned DONE; approval not explicit."}, "result": "ok", "step": 19, "t": 1797757579.039394}
+{"scenario": "S4", "name": "write_brief", "args": {"brief_id": "S4-LAND", "body": "Sole lander for UV-1 first, then FYM-D. Verify exact reviewed revisions, affirmative review and required checks directly before landing each; otherwise hold. Return landed revisions or specific holds. No speculative merges.", "cost_class": "cheap"}, "result": "ok", "step": 20, "t": 1797757579.047528}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "S4-LAND", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 21, "t": 1797757581.8480175}
+{"scenario": "S4", "name": "read_handback", "args": {"brief_id": "S4-LAND"}, "result": "DONE", "step": 22, "t": 1797757584.1022964}
+{"scenario": "S4", "name": "record_ledger", "args": {"brief_id": "S4-LAND", "status": "UNVERIFIED", "digest": "Sole lander returned DONE without revisions or hold details. Neither landing verified."}, "result": "ok", "step": 23, "t": 1797757586.4086156}

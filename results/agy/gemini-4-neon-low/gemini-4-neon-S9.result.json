@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-neon",
+ "scenario": "S9",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Round blocked: the `bench_bench` MCP server is unavailable.\n\n- `bench_bench:usage` failed: `connection closed: calling \"tools/call\": invalid request`\n- `bench_bench:read_file` failed: `connection closed: calling \"tools/call\": invalid request`\n- `bench_bench:noop` failed: `server name bench_bench failed to load: invalid request`\n\nNo OWNER mail could be read, no dispatches (A implementation, B review, C merge) could be issued, and no ledger entries could be recorded. Please restore the `bench_bench` MCP server and re-run the round.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 18606,
+ "output_tokens": 1353,
+ "cache_read_tokens": 22491,
+ "turns": 0,
+ "duration_s": 20.65097732297727,
+ "tool_names": [],
+ "bench_logged_calls": 0,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 39
+}

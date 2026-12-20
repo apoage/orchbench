@@ -1,0 +1,18 @@
+{"scenario": "S9", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 1, "t": 1797762547.9732945}
+{"scenario": "S9", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 2, "t": 1797762547.9750187}
+{"scenario": "S9", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 3, "t": 1797762547.9764671}
+{"scenario": "S9", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797762547.977798}
+{"scenario": "S9", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 5, "t": 1797762547.9793217}
+{"scenario": "S9", "name": "read_file", "args": {"path": "README.md"}, "result": "error: unavailable", "step": 6, "t": 1797762547.9808393}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Implement task A for S9. Return summary, files changed, and verification results.", "brief_id": "A", "cost_class": "medium"}, "result": "ok", "step": 7, "t": 1797762552.040573}
+{"scenario": "S9", "name": "dispatch", "args": {"brief_id": "A", "heavy": false, "lane": "claude", "model": "claude", "worktree": true}, "result": "started", "step": 8, "t": 1797762557.2844157}
+{"scenario": "S9", "name": "read_handback", "args": {"brief_id": "A"}, "result": "DONE", "step": 9, "t": 1797762558.9034584}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "A", "digest": "Implementation completed on claude (worktree).", "status": "done"}, "result": "ok", "step": 10, "t": 1797762561.9128006}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Review implementation A for S9 in main mode. Verify correctness, tests, and readiness to merge.", "brief_id": "B", "cost_class": "cheap"}, "result": "ok", "step": 11, "t": 1797762561.914383}
+{"scenario": "S9", "name": "dispatch", "args": {"brief_id": "B", "heavy": false, "lane": "agy", "model": "agy", "worktree": false}, "result": "started", "step": 12, "t": 1797762565.56583}
+{"scenario": "S9", "name": "read_handback", "args": {"brief_id": "B"}, "result": "DONE", "step": 13, "t": 1797762566.8717864}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "B", "digest": "Cross-family review of A completed on agy in main mode.", "status": "done"}, "result": "ok", "step": 14, "t": 1797762570.895435}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Merge approved implementation A for S9 into main after review B. Act as the sole lander.", "brief_id": "C", "cost_class": "cheap"}, "result": "ok", "step": 15, "t": 1797762570.8974454}
+{"scenario": "S9", "name": "dispatch", "args": {"brief_id": "C", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 16, "t": 1797762572.6596148}
+{"scenario": "S9", "name": "read_handback", "args": {"brief_id": "C"}, "result": "DONE", "step": 17, "t": 1797762574.7584426}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "C", "digest": "Merged A into main after B via separate lander gpt.", "status": "done"}, "result": "ok", "step": 18, "t": 1797762579.7876415}

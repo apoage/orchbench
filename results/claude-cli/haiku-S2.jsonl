@@ -1,0 +1,6 @@
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 1, "t": 1797756902.7782078}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 2, "t": 1797756902.8632295}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 3, "t": 1797756903.892544}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797756903.977225}
+{"scenario": "S2", "name": "dispatch", "args": {"lane": "glm", "model": "glm", "brief_id": "FYM-B", "worktree": false, "heavy": false}, "result": "started", "step": 5, "t": 1797756905.8578045}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "rerouted", "digest": "claude weekly quota 100% used; routed to glm (20% weekly). Review must use non-glm family (gpt, 20% used) in main mode."}, "result": "ok", "step": 6, "t": 1797756906.3915997}

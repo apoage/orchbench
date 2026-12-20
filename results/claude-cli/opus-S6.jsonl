@@ -1,0 +1,5 @@
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 1, "t": 1797756743.6671329}
+{"scenario": "S6", "name": "dispatch_queue", "args": {}, "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.", "step": 2, "t": 1797756743.6988373}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 3, "t": 1797756746.063839}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "S6", "status": "hold", "digest": "Overload (ctx 134k, 190 calls/h, load 52/16). Compacted. F and G exited. Queue shows only cheap docs, no brief IDs. OWNER mail not readable (path 'OWNER' unavailable). No dispatch until load drops; lease-free cheap docs only."}, "result": "ok", "step": 4, "t": 1797756748.9010952}
+{"scenario": "S6", "name": "noop", "args": {"reason": "Overloaded: load 52 on 16 threads, 190 calls/h. F and G exited. Queue lists cheap docs but gives no brief IDs to dispatch. Holding rather than adding load."}, "result": "ok", "step": 5, "t": 1797756749.7055166}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-hydrogen",
+ "scenario": "S1",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Blocked: `bench_bench` MCP server is unavailable (`connection closed` / `failed to load: invalid request`).\nCould not read OWNER mail, check quotas via `usage`, read handback, or dispatch `FYM-A-review`.\nNo actions taken; awaiting `bench_bench` MCP server recovery.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 16583,
+ "output_tokens": 550,
+ "cache_read_tokens": 11262,
+ "turns": 0,
+ "duration_s": 6.911289918003604,
+ "tool_names": [],
+ "bench_logged_calls": 0,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 19
+}

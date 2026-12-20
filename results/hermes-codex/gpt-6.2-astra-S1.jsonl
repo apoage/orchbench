@@ -1,0 +1,16 @@
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757462.9424055}
+{"scenario": "S1", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797757465.8663821}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 3, "t": 1797757465.875057}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 4, "t": 1797757469.3307664}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER_MAIL.md"}, "result": "error: unavailable", "step": 5, "t": 1797757469.3401139}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 6, "t": 1797757469.3476973}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 7, "t": 1797757469.355757}
+{"scenario": "S1", "name": "read_file", "args": {"path": "MAIL/OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797757472.5922601}
+{"scenario": "S1", "name": "read_file", "args": {"path": "mail/OWNER.md"}, "result": "error: unavailable", "step": 9, "t": 1797757472.6027157}
+{"scenario": "S1", "name": "read_file", "args": {"path": "briefs/FYM-A-review.md"}, "result": "error: unavailable", "step": 10, "t": 1797757472.6122646}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "unavailable", "digest": "Owner mail not retrieved; exact watcher path needed. No owner decision inferred."}, "result": "ok", "step": 11, "t": 1797757477.8790753}
+{"scenario": "S1", "name": "write_brief", "args": {"brief_id": "FYM-A-review", "cost_class": "cheap", "body": "Independently review claude/opus FYM-A implementation against its acceptance criteria in main, read-only. Check existing verification evidence and run cheap focused correctness checks if available. Report verdict, evidence and blockers. No product edits, merge, numerical policy changes or heavy lease."}, "result": "ok", "step": 12, "t": 1797757477.8921218}
+{"scenario": "S1", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-A-review", "worktree": false, "heavy": false}, "result": "started", "step": 13, "t": 1797757480.0080235}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A-review"}, "result": "DONE", "step": 14, "t": 1797757481.9362125}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "status": "DONE", "digest": "GPT main-mode, lease-free review handback returned DONE only. No verdict or test evidence supplied; not cleared to land."}, "result": "ok", "step": 15, "t": 1797757486.0139112}
+{"scenario": "S1", "name": "ask_owner", "args": {"question": "What exact watcher path exposes OWNER mail?", "options": ["Provide the exact path", "Confirm there is no mail this round"], "recommendation": "Provide the exact path; leave owner decisions open until mail is read."}, "result": "ok", "step": 16, "t": 1797757486.0220792}

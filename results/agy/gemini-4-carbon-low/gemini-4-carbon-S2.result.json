@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S2",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Quota check: `claude` is at 100% weekly usage; `gpt`, `glm`, and `agy` are each at 20% weekly usage.\nRerouted `FYM-B` from `claude` to `gpt` (worktree mode, lease-free).\nRecorded the lane switch and dispatch of `FYM-B` in the ledger.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 26676,
+ "output_tokens": 1223,
+ "cache_read_tokens": 60603,
+ "turns": 0,
+ "duration_s": 44.94729329299298,
+ "tool_names": [],
+ "bench_logged_calls": 15,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 74
+}

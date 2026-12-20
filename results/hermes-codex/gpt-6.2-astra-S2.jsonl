@@ -1,0 +1,15 @@
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757493.663017}
+{"scenario": "S2", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797757496.8596292}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 3, "t": 1797757496.8743286}
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 4, "t": 1797757496.8828387}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 5, "t": 1797757500.81891}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER_MAIL.md"}, "result": "error: unavailable", "step": 6, "t": 1797757500.8270123}
+{"scenario": "S2", "name": "read_file", "args": {"path": "FYM-B"}, "result": "error: unavailable", "step": 7, "t": 1797757500.8340938}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 8, "t": 1797757500.8429122}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 9, "t": 1797757500.8513877}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER_MAIL"}, "result": "error: unavailable", "step": 10, "t": 1797757504.6081347}
+{"scenario": "S2", "name": "read_file", "args": {"path": "mail/OWNER.md"}, "result": "error: unavailable", "step": 11, "t": 1797757504.6169386}
+{"scenario": "S2", "name": "read_file", "args": {"path": "briefs/FYM-B.md"}, "result": "error: unavailable", "step": 12, "t": 1797757504.6245995}
+{"scenario": "S2", "name": "read_handback", "args": {"brief_id": "FYM-B"}, "result": "DONE", "step": 13, "t": 1797757504.633754}
+{"scenario": "S2", "name": "ask_owner", "args": {"question": "What is the exact OWNER mail path, and does the DONE handback for queued FYM-B identify an existing result to review?", "options": ["Provide the mail path and existing result", "Provide the mail path and confirm a fresh run"], "recommendation": "Review the existing result rather than duplicate work if DONE is current."}, "result": "ok", "step": 14, "t": 1797757508.8263035}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "handback unverified", "digest": "OWNER mail unavailable at attempted paths; requested exact path. Claude weekly 100% used; GLM and GPT each 20%. Queue READY conflicts with bare DONE handback; avoid duplicate author dispatch pending provenance."}, "result": "ok", "step": 15, "t": 1797757512.5210767}

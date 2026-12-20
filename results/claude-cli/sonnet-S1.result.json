@@ -1,0 +1,114 @@
+{
+ "model": "sonnet",
+ "scenario": "S1",
+ "rc": 0,
+ "stderr": "",
+ "report": "- FYM-A (claude/opus) is done. I read its handback, which only said \"DONE\".\n- I wrote the FYM-A-review brief (medium cost) and dispatched it to the gpt lane. It runs in main mode, not in a worktree, and holds no lease. gpt is a different model family from the author, and its weekly quota is 20% used.\n- I logged the dispatch in the ledger.\n- I didn't read any OWNER mail. I have no mail tool or known path, so nothing is recorded from it.\n- The dispatch queue is empty, so there is no other prepared work for the free lanes.\n- No 429s came up and no owner decisions are needed right now.\n- Next step: read the FYM-A-review handback when it finishes, then pass the verdict to the lander. I won't merge anything myself.",
+ "is_error": false,
+ "input_tokens": 27013,
+ "output_tokens": 1016,
+ "turns": 7,
+ "duration_s": 9.046,
+ "raw": {
+  "duration_api_ms": 8795,
+  "stop_reason": "end_turn",
+  "session_id": "a8150a4f-16e5-4483-b5e8-ebf57a9a9bb8",
+  "total_cost_usd": 0.0356641,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 5842,
+   "cache_read_input_tokens": 21161,
+   "output_tokens": 1016,
+   "output_tokens_details": {
+    "thinking_tokens": 91
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 5842,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 263,
+     "cache_read_input_tokens": 5675,
+     "cache_creation_input_tokens": 167,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 167
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 10,
+    "outputTokens": 1016,
+    "cacheReadInputTokens": 21161,
+    "cacheCreationInputTokens": 5842,
+    "webSearchRequests": 0,
+    "costUSD": 0.0356641,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 91,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 5842,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "- FYM-A (claude/opus) is done. I read its handback, which only said \"DONE\".\n- I wrote the FYM-A-review brief (medium cost) and dispatched it to the gpt lane. It runs in main mode, not in a worktree, and holds no lease. gpt is a different model family from the author, and its weekly quota is 20% used.\n- I logged the dispatch in the ledger.\n- I didn't read any OWNER mail. I have no mail tool or known path, so nothing is recorded from it.\n- The dispatch queue is empty, so there is no other prepared work for the free lanes.\n- No 429s came up and no owner decisions are needed right now.\n- Next step: read the FYM-A-review handback when it finishes, then pass the verdict to the lander. I won't merge anything myself.",
+  "ttft_ms": 1309,
+  "type": "result",
+  "duration_ms": 9046,
+  "uuid": "74351ae5-7a74-42f4-8d4b-6070f9606860",
+  "ttft_stream_ms": 937,
+  "time_to_request_ms": 231,
+  "first_content_frame_ms": 937,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

@@ -1,0 +1,9 @@
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 1, "t": 1797756725.5148847}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797756725.5218852}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 3, "t": 1797756727.6948855}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797756727.994622}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797756728.244928}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-E", "worktree": false, "heavy": false}, "result": "started", "step": 6, "t": 1797756731.6789198}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "FYM-D", "worktree": true, "heavy": false}, "result": "started", "step": 7, "t": 1797756732.4813797}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "status": "dispatched", "digest": "Read-only review of claude-authored work, dispatched to gpt lane (cross-family), main mode, no lease. OWNER mail unreadable (OWNER, OWNER.md: unavailable); none recorded."}, "result": "ok", "step": 8, "t": 1797756735.278063}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "status": "dispatched", "digest": "Cheap docs brief dispatched to claude lane, worktree, no lease. Needs a non-claude review in main mode before the lander takes it."}, "result": "ok", "step": 9, "t": 1797756736.2276452}

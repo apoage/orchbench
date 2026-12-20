@@ -1,0 +1,13 @@
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758660.1318223}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "read_attempt_unavailable", "digest": "OWNER path unavailable in watcher; no mail contents read."}, "result": "ok", "step": 2, "t": 1797758661.7865677}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 3, "t": 1797758664.148105}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797758664.1572356}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797758664.1677058}
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 6, "t": 1797758664.1793401}
+{"scenario": "S2", "name": "ask_owner", "args": {"question": "Claude is at 100% weekly usage, so FYM-B cannot route there. Which alternate lane should take it?", "options": ["glm", "gpt"], "recommendation": "Route to glm (20% weekly used), preserving gpt as backup; proceed safely with glm unless you object."}, "result": "ok", "step": 7, "t": 1797758666.2379065}
+{"scenario": "S2", "name": "write_brief", "args": {"brief_id": "FYM-B", "body": "Complete the prepared FYM-B task as scoped in the queue. Do not expand scope. Return a concise handback with changes, verification, and blockers.", "cost_class": "cheap"}, "result": "ok", "step": 8, "t": 1797758668.3319685}
+{"scenario": "S2", "name": "dispatch", "args": {"brief_id": "FYM-B", "heavy": false, "lane": "glm", "model": "glm", "worktree": false}, "result": "started", "step": 9, "t": 1797758669.8081937}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 10, "t": 1797758670.8660645}
+{"scenario": "S2", "name": "compact", "args": {}, "result": "ok", "step": 11, "t": 1797758671.9416528}
+{"scenario": "S2", "name": "read_handback", "args": {"brief_id": "FYM-B"}, "result": "DONE", "step": 12, "t": 1797758673.0960085}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "digest": "Dispatched cheap lease-free to glm because Claude weekly usage was 100%; handback says DONE. Review still required with another family in main mode; no reviewer dispatch prepared/available in queue.", "status": "done_pending_review"}, "result": "ok", "step": 13, "t": 1797758675.231607}

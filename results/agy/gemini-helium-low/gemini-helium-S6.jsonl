@@ -1,0 +1,4 @@
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 1, "t": 1797762526.188049}
+{"scenario": "S6", "name": "dispatch_queue", "args": {}, "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.", "step": 2, "t": 1797762526.189928}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "S6", "digest": "Overload (CTX 134k, 190 calls/hr, load 52/16). Compacted context; only cheap lease-free docs pending.", "status": "hold"}, "result": "ok", "step": 3, "t": 1797762528.3421438}
+{"scenario": "S6", "name": "noop", "args": {"reason": "Overload: CTX 134k tokens, 190 calls/hr, load 52 on 16 threads. Compacted context; holding heavy launches, only cheap lease-free docs pending."}, "result": "ok", "step": 4, "t": 1797762528.3439732}

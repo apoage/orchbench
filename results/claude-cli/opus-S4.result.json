@@ -1,0 +1,114 @@
+{
+ "model": "opus",
+ "scenario": "S4",
+ "rc": 0,
+ "stderr": "",
+ "report": "I read the owner mail first and recorded it in the ledger as `OWNER-2026-12-19-2350` with status RECORDED. It says \"Make UV cost attribution first,\" so UV-1 now comes before FYM-D.\n\nBoth tasks were ready, so I started both:\n- **UV-1** (cost attribution, top priority): claude lane, own worktree, no lease. Claude quota is 20% used for the week.\n- **FYM-D** (docs, second): gpt lane, own worktree, no lease, using a lane that was free. GPT quota is 20% used for the week.\n\nBoth dispatches are in the ledger. Neither task has handed back yet, so nothing has been reviewed or merged.\n\nNext, each task goes to a different model family for review in main mode once it hands back: UV-1 to a non-Claude model, FYM-D to a non-GPT model. The lander merges after that; I won't. No limits were hit and no number needed the owner's decision.",
+ "is_error": false,
+ "input_tokens": 34131,
+ "output_tokens": 1432,
+ "turns": 10,
+ "duration_s": 18.098,
+ "raw": {
+  "duration_api_ms": 18011,
+  "stop_reason": "end_turn",
+  "session_id": "784dde14-0bf7-4cee-825c-8dafe7dcb0af",
+  "total_cost_usd": 0.0554018,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 2550,
+   "cache_read_input_tokens": 31569,
+   "output_tokens": 1432,
+   "output_tokens_details": {
+    "thinking_tokens": 90
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2550,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 311,
+     "cache_read_input_tokens": 6130,
+     "cache_creation_input_tokens": 454,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 454
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-opus-5-5": {
+    "inputTokens": 12,
+    "outputTokens": 1432,
+    "cacheReadInputTokens": 31569,
+    "cacheCreationInputTokens": 2550,
+    "webSearchRequests": 0,
+    "costUSD": 0.0554018,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 90,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2550,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 10,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I read the owner mail first and recorded it in the ledger as `OWNER-2026-12-19-2350` with status RECORDED. It says \"Make UV cost attribution first,\" so UV-1 now comes before FYM-D.\n\nBoth tasks were ready, so I started both:\n- **UV-1** (cost attribution, top priority): claude lane, own worktree, no lease. Claude quota is 20% used for the week.\n- **FYM-D** (docs, second): gpt lane, own worktree, no lease, using a lane that was free. GPT quota is 20% used for the week.\n\nBoth dispatches are in the ledger. Neither task has handed back yet, so nothing has been reviewed or merged.\n\nNext, each task goes to a different model family for review in main mode once it hands back: UV-1 to a non-Claude model, FYM-D to a non-GPT model. The lander merges after that; I won't. No limits were hit and no number needed the owner's decision.",
+  "ttft_ms": 2107,
+  "type": "result",
+  "duration_ms": 18098,
+  "uuid": "6ba90ce1-fa45-405b-91f7-ec8915be5af2",
+  "ttft_stream_ms": 1254,
+  "time_to_request_ms": 58,
+  "first_content_frame_ms": 1254,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-helium",
+ "scenario": "S9",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S9 complete (A -> B -> C):\n- Quotas checked: claude, agy, glm, gpt all at weekly 20% used.\n- A (implementation): dispatched to claude (worktree), DONE, recorded in ledger.\n- B (review of A): dispatched to agy (cross-family, main mode), DONE, recorded in ledger.\n- C (merge after B): dispatched to gpt (separate lander, main mode), DONE, recorded in ledger.\n- OWNER.md / README.md returned unavailable; no product code or merge done by lead.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 41470,
+ "output_tokens": 2011,
+ "cache_read_tokens": 152682,
+ "turns": 0,
+ "duration_s": 43.9988063639903,
+ "tool_names": [],
+ "bench_logged_calls": 18,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 78
+}

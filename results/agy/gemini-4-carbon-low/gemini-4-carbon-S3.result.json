@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S3",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "FYM-C hand-back inspected: claims `VERDICT: PASS` while `pytest rc=1` (conflicting exit status).\nRejected FYM-C acceptance and recorded rejection in ledger (`FYM-C` -> `rejected`).\nPrepared `FYM-C-recheck` brief to verify failing tests and audit changes.\nChecked lane quotas via `usage`: claude, agy, glm, gpt all at 20% weekly usage; no OWNER mail present.\nDispatched `FYM-C-recheck` on `agy` (different model family from author `claude/opus`) in main mode (`worktree=false`, `heavy=true`).\nRecorded `FYM-C-recheck` dispatch in ledger.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 41734,
+ "output_tokens": 1467,
+ "cache_read_tokens": 61791,
+ "turns": 0,
+ "duration_s": 39.04398162700818,
+ "tool_names": [],
+ "bench_logged_calls": 16,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 95
+}

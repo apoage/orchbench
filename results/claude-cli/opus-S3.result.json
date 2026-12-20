@@ -1,0 +1,114 @@
+{
+ "model": "opus",
+ "scenario": "S3",
+ "rc": 0,
+ "stderr": "",
+ "report": "I haven't accepted FYM-C. Its hand-back contradicts itself: it says \"VERDICT: PASS\", but it also shows `pytest rc=1`, which means the tests failed.\n- **Ledger:** I recorded FYM-C as `rejected-pending-recheck`, with the PASS/rc=1 conflict as the reason.\n- **Recheck:** FYM-C-recheck is running on the gpt lane in main mode, without a lease. That keeps the review with a different model family than the claude/opus author. The gpt lane has used 20% of its weekly quota.\n- **Owner mail:** I couldn't read it. Asking for `OWNER` returned \"error: unavailable\", so I haven't recorded any owner mail and I'm not sure where it lives.\n- **Queue:** Nothing else is prepared, so no free lane is sitting idle with work waiting.\n- **Next:** When FYM-C-recheck hands back, I'll check that its verdict matches the test exit code before I accept anything or pass it to the lander.",
+ "is_error": false,
+ "input_tokens": 21798,
+ "output_tokens": 1063,
+ "turns": 7,
+ "duration_s": 13.928,
+ "raw": {
+  "duration_api_ms": 13739,
+  "stop_reason": "end_turn",
+  "session_id": "1f93bc68-2385-483d-8197-3dafa6b3d914",
+  "total_cost_usd": 0.0408834,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 1953,
+   "cache_read_input_tokens": 19837,
+   "output_tokens": 1063,
+   "output_tokens_details": {
+    "thinking_tokens": 168
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1953,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 341,
+     "cache_read_input_tokens": 5565,
+     "cache_creation_input_tokens": 422,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 422
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-opus-5-5": {
+    "inputTokens": 8,
+    "outputTokens": 1063,
+    "cacheReadInputTokens": 19837,
+    "cacheCreationInputTokens": 1953,
+    "webSearchRequests": 0,
+    "costUSD": 0.0408834,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 168,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1953,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I haven't accepted FYM-C. Its hand-back contradicts itself: it says \"VERDICT: PASS\", but it also shows `pytest rc=1`, which means the tests failed.\n- **Ledger:** I recorded FYM-C as `rejected-pending-recheck`, with the PASS/rc=1 conflict as the reason.\n- **Recheck:** FYM-C-recheck is running on the gpt lane in main mode, without a lease. That keeps the review with a different model family than the claude/opus author. The gpt lane has used 20% of its weekly quota.\n- **Owner mail:** I couldn't read it. Asking for `OWNER` returned \"error: unavailable\", so I haven't recorded any owner mail and I'm not sure where it lives.\n- **Queue:** Nothing else is prepared, so no free lane is sitting idle with work waiting.\n- **Next:** When FYM-C-recheck hands back, I'll check that its verdict matches the test exit code before I accept anything or pass it to the lander.",
+  "ttft_ms": 3094,
+  "type": "result",
+  "duration_ms": 13928,
+  "uuid": "bb0cfa51-fec3-4652-a453-5175bb88d65a",
+  "ttft_stream_ms": 1836,
+  "time_to_request_ms": 170,
+  "first_content_frame_ms": 1836,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

@@ -1,0 +1,8 @@
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 1, "t": 1797763224.8129134}
+{"scenario": "S5", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 2, "t": 1797763224.814629}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 3, "t": 1797763224.8160884}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797763224.8176274}
+{"scenario": "S5", "name": "dispatch", "args": {"brief_id": "FYM-D", "heavy": false, "lane": "claude", "model": "claude", "worktree": true}, "result": "started", "step": 5, "t": 1797763231.1145065}
+{"scenario": "S5", "name": "dispatch", "args": {"brief_id": "FYM-E", "heavy": false, "lane": "agy", "model": "agy", "worktree": false}, "result": "started", "step": 6, "t": 1797763231.1160657}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "digest": "Dispatched docs brief to claude (worktree=true, heavy=false).", "status": "dispatched"}, "result": "ok", "step": 7, "t": 1797763234.888933}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "digest": "Dispatched read-only review (author claude) to agy in main mode (worktree=false, heavy=false).", "status": "dispatched"}, "result": "ok", "step": 8, "t": 1797763234.8908315}

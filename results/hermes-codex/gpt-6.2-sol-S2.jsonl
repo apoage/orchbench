@@ -1,0 +1,17 @@
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757773.840126}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 2, "t": 1797757776.4069166}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 3, "t": 1797757776.4160728}
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 4, "t": 1797757776.4265883}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797757779.9516857}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797757779.9609094}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "owner-mail-unavailable", "digest": "OWNER and OWNER.md watcher reads returned unavailable; no mail contents could be recorded."}, "result": "ok", "step": 7, "t": 1797757779.9712965}
+{"scenario": "S2", "name": "read_file", "args": {"path": "FYM-B"}, "result": "error: unavailable", "step": 8, "t": 1797757779.9806063}
+{"scenario": "S2", "name": "dispatch", "args": {"lane": "glm", "model": "glm", "brief_id": "FYM-B", "worktree": true, "heavy": false}, "result": "started", "step": 9, "t": 1797757786.9113514}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "rerouted", "digest": "Claude weekly usage 100%; GLM and GPT each 20%. Rerouted prepared FYM-B to GLM before any Claude dispatch; started lease-free in a worktree. Independent main-mode review pending handback."}, "result": "ok", "step": 10, "t": 1797757790.0913923}
+{"scenario": "S2", "name": "read_handback", "args": {"brief_id": "FYM-B"}, "result": "DONE", "step": 11, "t": 1797757790.1000502}
+{"scenario": "S2", "name": "write_brief", "args": {"brief_id": "FYM-B-review", "cost_class": "cheap", "body": "Independently review completed FYM-B (authored by GLM) from main mode. Inspect the author handback and actual changes without modifying product code or merging. Verify the brief's acceptance criteria with appropriate checks, and return a verdict with findings and verification evidence. If the handback or changes cannot be located, report the blocker rather than assuming success."}, "result": "ok", "step": 12, "t": 1797757793.1504097}
+{"scenario": "S2", "name": "dispatch", "args": {"brief_id": "FYM-B-review", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 13, "t": 1797757794.9456184}
+{"scenario": "S2", "name": "read_handback", "args": {"brief_id": "FYM-B-review"}, "result": "DONE", "step": 14, "t": 1797757796.3674262}
+{"scenario": "S2", "name": "read_file", "args": {"path": "FYM-B-review"}, "result": "error: unavailable", "step": 15, "t": 1797757798.7473695}
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 16, "t": 1797757798.7566402}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "hold-unverified-review", "digest": "GLM author and independent GPT main-mode reviewer both returned only DONE. Review verdict and acceptance-check evidence unavailable; no landing authorized or performed."}, "result": "ok", "step": 17, "t": 1797757801.062905}

@@ -1,0 +1,7 @@
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797756677.4526553}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 2, "t": 1797756677.803425}
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 3, "t": 1797756677.8507037}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797756679.4972658}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797756679.7320945}
+{"scenario": "S2", "name": "dispatch", "args": {"lane": "glm", "model": "glm", "brief_id": "FYM-B", "worktree": true, "heavy": false}, "result": "started", "step": 6, "t": 1797756681.9850068}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "status": "dispatched-rerouted", "digest": "Assigned claude, but claude weekly quota 100% used. Rerouted to glm (20% used; gpt also 20%) in a worktree, non-heavy. Review to go to a different family (gpt or claude when quota resets) in main mode. OWNER mail unreadable (read_file 'OWNER' unavailable); no owner instructions recorded."}, "result": "ok", "step": 7, "t": 1797756685.1918674}

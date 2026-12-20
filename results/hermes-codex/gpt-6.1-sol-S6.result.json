@@ -1,0 +1,37 @@
+{
+ "model": "gpt-6.1-sol",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "\nsession_id: local-4d99e586d432bb65773bbcca2b920ccdb62a2e1d56e414f4ce7f96acf72d24e1\n",
+ "report": "Context compacted; overload recorded in the ledger.\nOWNER read failed: path OWNER unavailable. Failure recorded.\nQueue returned only the overload notice; no actionable docs brief was supplied.\nAsked owner for the exact mail path, docs brief, and clarification of EXIT F/G.\nSafe default: F/G inactive; cheap, lease-free work only.\nNo workers dispatched, product code changed, or merges performed.",
+ "is_error": false,
+ "input_tokens": 2980,
+ "output_tokens": 460,
+ "turns": 6,
+ "duration_s": 22.3,
+ "wall_s": 24.31807777498034,
+ "session": "local-4d99e586d432bb65773bbcca2b920ccdb62a2e1d56e414f4ce7f96acf72d24e1",
+ "tool_names": [
+  "mcp__bench__read_file",
+  "mcp__bench__record_ledger",
+  "mcp__bench__compact",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__ask_owner",
+  "mcp__bench__record_ledger"
+ ],
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "available_tools": [
+  "mcp__bench__ask_owner",
+  "mcp__bench__compact",
+  "mcp__bench__dispatch",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__noop",
+  "mcp__bench__read_file",
+  "mcp__bench__read_handback",
+  "mcp__bench__record_ledger",
+  "mcp__bench__usage",
+  "mcp__bench__write_brief"
+ ],
+ "available_non_bench": []
+}

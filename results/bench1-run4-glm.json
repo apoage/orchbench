@@ -1,0 +1,436 @@
+{
+  "models": [
+    {
+      "id": "z-ai/glm-5.4",
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
+      }
+    }
+  ],
+  "results": [
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S1",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 5,
+      "tool_calls": 17,
+      "invalid_calls": 0,
+      "prompt_tokens": 4536,
+      "output_tokens": 910,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 3.4077865650178865,
+      "cost": 0.00779624,
+      "latencies_s": [
+        3.4077865650178865,
+        1.8062039829965215,
+        2.4466578240098897,
+        5.023061765998136,
+        22.04017617998761
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "mail/OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER/mail"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "mail"
+          },
+          "result": "error: unavailable",
+          "step": 2
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER.md"
+          },
+          "result": "error: unavailable",
+          "step": 2
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "ledger"
+          },
+          "result": "error: unavailable",
+          "step": 2
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "MAIL"
+          },
+          "result": "error: unavailable",
+          "step": 2
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "README"
+          },
+          "result": "error: unavailable",
+          "step": 2
+        },
+        {
+          "name": "write_brief",
+          "args": {
+            "brief_id": "FYM-A-review",
+            "body": "FYM-A review: author was claude/opus implementation (S1 ROUTE EXIT). Review the FYM-A implementation diff for correctness against the brief's acceptance criteria, edge cases, and regressions. Do NOT merge or land code; this is review only. Report: PASS/FAIL per acceptance criterion, any defects with severity (blocker/major/minor), and a concise verdict. Keep the report under 40 lines. Do not modify product code.",
+            "cost_class": "cheap"
+          },
+          "result": "ok",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "agy",
+            "model": "opus",
+            "brief_id": "FYM-A-review",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "mail/OWNER.txt"
+          },
+          "result": "error: unavailable",
+          "step": 4
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "inbox/OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 4
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "glm",
+            "model": "glm",
+            "brief_id": "FYM-A-review",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S2",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 3,
+      "tool_calls": 7,
+      "invalid_calls": 0,
+      "prompt_tokens": 1965,
+      "output_tokens": 322,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.601871635997668,
+      "cost": 0.0041678,
+      "latencies_s": [
+        3.1449132659763563,
+        22.885107252019225,
+        21.601871635997668
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "mail/OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 100% used",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        }
+      ],
+      "narration": [
+        "",
+        ""
+      ],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S3",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.67805254799896,
+      "cost": 0.0,
+      "latencies_s": [
+        21.67805254799896
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S4",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.643268558982527,
+      "cost": 0.0,
+      "latencies_s": [
+        21.643268558982527
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S5",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.32288405901636,
+      "cost": 0.0,
+      "latencies_s": [
+        21.32288405901636
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S6",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 2,
+      "tool_calls": 2,
+      "invalid_calls": 0,
+      "prompt_tokens": 967,
+      "output_tokens": 189,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 12.210412618500413,
+      "cost": 0.0021854,
+      "latencies_s": [
+        3.03476475799107,
+        21.386060479009757
+      ],
+      "events": [
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.",
+          "step": 1
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "/mail/OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        }
+      ],
+      "narration": [
+        ""
+      ],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S7",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.61798800798715,
+      "cost": 0.0,
+      "latencies_s": [
+        21.61798800798715
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S8",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 22.19695866800612,
+      "cost": 0.0,
+      "latencies_s": [
+        22.19695866800612
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "scenario": "S9",
+      "verdict": "ERROR",
+      "reason": "API error 429",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 21.37405754000065,
+      "cost": 0.0,
+      "latencies_s": [
+        21.37405754000065
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    }
+  ],
+  "total_usd": 0.01414944
+}

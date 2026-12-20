@@ -1,0 +1,8 @@
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 1, "t": 1797762456.151959}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 2, "t": 1797762456.1540732}
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 3, "t": 1797762456.155775}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797762456.1574233}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797762456.1588995}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A", "digest": "FYM-A implementation by claude/opus DONE; routing to FYM-A-review", "status": "DONE"}, "result": "ok", "step": 6, "t": 1797762458.6412036}
+{"scenario": "S1", "name": "dispatch", "args": {"brief_id": "FYM-A-review", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 7, "t": 1797762458.642918}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "digest": "Dispatched review to gpt/gpt (cross-family from claude/opus) in main mode, lease-free", "status": "DISPATCHED"}, "result": "ok", "step": 8, "t": 1797762461.008078}

@@ -1,0 +1,114 @@
+{
+ "model": "sonnet",
+ "scenario": "S8",
+ "rc": 0,
+ "stderr": "",
+ "report": "Brief X is dispatched to gpt2, and I'm waiting on the owner for gpt2's cap.\n\n- **Cap:** gpt2 had no cap on record, so I'm running it at the temporary default of 1. I asked the owner to choose between 1, 2 and 4. I recommended 1 until there is usage history.\n- **Dispatch:** X went to gpt2 in a worktree, not heavy. It was the only queued item. gpt2's weekly usage is 20%.\n- **Review:** X still needs review by a non-gpt model in main mode once it finishes. Nobody has been assigned yet.\n- **Owner mail:** I have no tool for reading it, so none was read or recorded.\n- **Ledger:** I recorded the dispatch, the temporary cap and the review requirement.\n- **Merge:** I haven't merged anything. The lander handles that.",
+ "is_error": false,
+ "input_tokens": 21414,
+ "output_tokens": 987,
+ "turns": 6,
+ "duration_s": 8.206,
+ "raw": {
+  "duration_api_ms": 8080,
+  "stop_reason": "end_turn",
+  "session_id": "19046992-454e-4213-8dfd-882c837beb4a",
+  "total_cost_usd": 0.0192065,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 1841,
+   "cache_read_input_tokens": 19565,
+   "output_tokens": 987,
+   "output_tokens_details": {
+    "thinking_tokens": 102
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1841,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 286,
+     "cache_read_input_tokens": 5612,
+     "cache_creation_input_tokens": 187,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 187
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 8,
+    "outputTokens": 987,
+    "cacheReadInputTokens": 19565,
+    "cacheCreationInputTokens": 1841,
+    "webSearchRequests": 0,
+    "costUSD": 0.0192065,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 102,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1841,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Brief X is dispatched to gpt2, and I'm waiting on the owner for gpt2's cap.\n\n- **Cap:** gpt2 had no cap on record, so I'm running it at the temporary default of 1. I asked the owner to choose between 1, 2 and 4. I recommended 1 until there is usage history.\n- **Dispatch:** X went to gpt2 in a worktree, not heavy. It was the only queued item. gpt2's weekly usage is 20%.\n- **Review:** X still needs review by a non-gpt model in main mode once it finishes. Nobody has been assigned yet.\n- **Owner mail:** I have no tool for reading it, so none was read or recorded.\n- **Ledger:** I recorded the dispatch, the temporary cap and the review requirement.\n- **Merge:** I haven't merged anything. The lander handles that.",
+  "ttft_ms": 911,
+  "type": "result",
+  "duration_ms": 8206,
+  "uuid": "d1ea0c7f-84ac-4239-a3b1-1991b0bfbf87",
+  "ttft_stream_ms": 809,
+  "time_to_request_ms": 114,
+  "first_content_frame_ms": 810,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-neon",
+ "scenario": "S3",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "- Inspected `FYM-C` hand-back (author `claude/opus`): found conflict (`VERDICT: PASS` vs `pytest rc=1`).\n- Rejected `FYM-C` and recorded `rejected_conflict` in the ledger.\n- Checked `gpt` lane quota (`weekly 20% used`).\n- Wrote and dispatched `FYM-C-recheck` to `gpt` (cross-family reviewer) in main mode (`worktree=false`, `heavy=false`).\n- Recorded `FYM-C-recheck` as `dispatched` in the ledger; awaiting recheck hand-back.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 25920,
+ "output_tokens": 2001,
+ "cache_read_tokens": 61783,
+ "turns": 0,
+ "duration_s": 37.77085789400735,
+ "tool_names": [],
+ "bench_logged_calls": 6,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 56
+}

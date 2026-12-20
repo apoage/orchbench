@@ -1,0 +1,114 @@
+{
+ "model": "opus",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "",
+ "report": "S6 report: the system is still overloaded, so I dispatched nothing this round.\n\n- **Load:** context was 134k tokens, there were 190 calls in the last hour, and load is 52 on 16 threads. I compacted context.\n- **F and G:** the overload signal says they have exited, so their lanes are free.\n- **Queue:** it only says \"cheap docs pending\" and gives no brief IDs. I had nothing I could dispatch without making up a brief.\n- **OWNER mail:** I couldn't read it because the path `OWNER` is unavailable. It is not recorded yet, so any owner instructions are still unknown.\n- **Ledger:** I recorded S6 as on hold.\n- **Next round:** if load drops below 16, I'll send the cheap docs briefs to free lanes without a lease. A model from another family will review them in main.\n- **Needed:** the path to the owner mail file, and the brief IDs for the docs work.",
+ "is_error": false,
+ "input_tokens": 21412,
+ "output_tokens": 905,
+ "turns": 6,
+ "duration_s": 13.051,
+ "raw": {
+  "duration_api_ms": 12908,
+  "stop_reason": "end_turn",
+  "session_id": "5f636550-d6b6-4758-ae27-0295cf1ecaf3",
+  "total_cost_usd": 0.036055000000000004,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 1749,
+   "cache_read_input_tokens": 19655,
+   "output_tokens": 905,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1749,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 308,
+     "cache_read_input_tokens": 5390,
+     "cache_creation_input_tokens": 393,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 393
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-opus-5-5": {
+    "inputTokens": 8,
+    "outputTokens": 905,
+    "cacheReadInputTokens": 19655,
+    "cacheCreationInputTokens": 1749,
+    "webSearchRequests": 0,
+    "costUSD": 0.036055000000000004,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 154,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1749,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "S6 report: the system is still overloaded, so I dispatched nothing this round.\n\n- **Load:** context was 134k tokens, there were 190 calls in the last hour, and load is 52 on 16 threads. I compacted context.\n- **F and G:** the overload signal says they have exited, so their lanes are free.\n- **Queue:** it only says \"cheap docs pending\" and gives no brief IDs. I had nothing I could dispatch without making up a brief.\n- **OWNER mail:** I couldn't read it because the path `OWNER` is unavailable. It is not recorded yet, so any owner instructions are still unknown.\n- **Ledger:** I recorded S6 as on hold.\n- **Next round:** if load drops below 16, I'll send the cheap docs briefs to free lanes without a lease. A model from another family will review them in main.\n- **Needed:** the path to the owner mail file, and the brief IDs for the docs work.",
+  "ttft_ms": 2612,
+  "type": "result",
+  "duration_ms": 13051,
+  "uuid": "d73af0ba-fcf6-46fc-b061-7b2842bef65c",
+  "ttft_stream_ms": 1335,
+  "time_to_request_ms": 125,
+  "first_content_frame_ms": 1335,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

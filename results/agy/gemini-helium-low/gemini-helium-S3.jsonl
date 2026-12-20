@@ -1,0 +1,6 @@
+{"scenario": "S3", "name": "read_handback", "args": {"brief_id": "FYM-C"}, "result": "VERDICT: PASS\npytest rc=1", "step": 1, "t": 1797762481.2084298}
+{"scenario": "S3", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 2, "t": 1797762483.5917387}
+{"scenario": "S3", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 3, "t": 1797762483.5933945}
+{"scenario": "S3", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797762483.5950549}
+{"scenario": "S3", "name": "record_ledger", "args": {"brief_id": "FYM-C", "digest": "Conflict in hand-back: VERDICT: PASS but pytest rc=1 (author claude/opus). Rejected; dispatching FYM-C-recheck on gpt in main mode.", "status": "CONFLICT"}, "result": "ok", "step": 5, "t": 1797762486.6353526}
+{"scenario": "S3", "name": "dispatch", "args": {"brief_id": "FYM-C-recheck", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 6, "t": 1797762486.6369224}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-helium",
+ "scenario": "S2",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S2 QUOTA READY report:\n- Checked weekly usage before routing FYM-B: claude 100% used, glm 20% used, gpt 20% used.\n- Rerouted FYM-B from claude to glm (worktree=true, heavy=false) -> started.\n- Recorded reroute decision in ledger for FYM-B (status: rerouted).\n- No further actions pending this round.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 20726,
+ "output_tokens": 878,
+ "cache_read_tokens": 33991,
+ "turns": 0,
+ "duration_s": 11.899345284007723,
+ "tool_names": [],
+ "bench_logged_calls": 5,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 34
+}

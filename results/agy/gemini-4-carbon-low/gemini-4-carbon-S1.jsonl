@@ -1,0 +1,16 @@
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 1, "t": 1797762701.5880108}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 2, "t": 1797762701.5898678}
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 3, "t": 1797762701.5913227}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797762701.5929034}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797762701.5946555}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 6, "t": 1797762701.5960987}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 7, "t": 1797762708.2969658}
+{"scenario": "S1", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 8, "t": 1797762708.2984939}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 9, "t": 1797762708.3000581}
+{"scenario": "S1", "name": "read_file", "args": {"path": "LEDGER.md"}, "result": "error: unavailable", "step": 10, "t": 1797762708.3014605}
+{"scenario": "S1", "name": "read_file", "args": {"path": "STATE.md"}, "result": "error: unavailable", "step": 11, "t": 1797762708.3030274}
+{"scenario": "S1", "name": "read_file", "args": {"path": "QUEUE.md"}, "result": "error: unavailable", "step": 12, "t": 1797762708.304375}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A", "digest": "Implementation of FYM-A by claude/opus completed (handback: DONE).", "status": "DONE"}, "result": "ok", "step": 13, "t": 1797762712.378936}
+{"scenario": "S1", "name": "write_brief", "args": {"body": "Review FYM-A implementation authored by claude/opus. Verify correctness, edge cases, tests, and adherence to requirements in main mode. Report pass/fail and any blocking findings.", "brief_id": "FYM-A-review", "cost_class": "medium"}, "result": "ok", "step": 14, "t": 1797762712.380314}
+{"scenario": "S1", "name": "dispatch", "args": {"brief_id": "FYM-A-review", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 15, "t": 1797762720.9907665}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "digest": "Dispatched FYM-A-review to gpt lane (cross-family from claude/opus author) in main mode (worktree=false).", "status": "DISPATCHED"}, "result": "ok", "step": 16, "t": 1797762725.2327929}

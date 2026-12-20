@@ -1,0 +1,13 @@
+# keys and secrets never belong here
+.env
+*.key
+*credentials*
+# environments
+.venv/
+__pycache__/
+*.pyc
+# raw published-bench runs (transcripts, catalog caches) stay out; reports stay in
+orchestrationbench/data/results/*/[0-9]*/
+orchestrationbench/data/results/*/models.json
+orchestrationbench/data/results/*.out
+results/agy/*/*.stream.jsonl

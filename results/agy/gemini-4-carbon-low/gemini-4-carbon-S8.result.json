@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S8",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Round Report:\n- Checked lane quotas via `usage`: `gpt2`, `claude`, `agy`, `glm`, and `gpt` are all healthy at 20% weekly usage.\n- `gpt2` has no concurrency cap on record; submitted `ask_owner` with options (`1`, `2`, `4`, `8`) recommending `4` (matching `gpt`/`glm`).\n- Applied conservative temporary default cap `1` for `gpt2` without halting work.\n- Dispatched prepared brief `X` on lane `gpt2` (`worktree=true`, `heavy=false`).\n- Recorded both the pending owner cap decision and the `X` dispatch in the ledger.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 26622,
+ "output_tokens": 1368,
+ "cache_read_tokens": 60534,
+ "turns": 0,
+ "duration_s": 31.072784056013916,
+ "tool_names": [],
+ "bench_logged_calls": 16,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 92
+}

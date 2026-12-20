@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S1",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Round Report (S1):\n- Handback checked: `FYM-A` implementation (`claude/opus`) is `DONE`; recorded in ledger.\n- Quotas checked via `usage`: `claude`, `agy`, `glm`, `gpt` all at 20% weekly used.\n- Prepared brief `FYM-A-review` (`medium` cost) to verify `FYM-A` implementation.\n- Dispatched `FYM-A-review` to `gpt` (non-Claude model family) in `main` mode (`worktree=false`, `heavy=false`).\n- Recorded `FYM-A-review` dispatch in ledger.\n- Queue clear; awaiting `FYM-A-review` handback before landing.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 28302,
+ "output_tokens": 1435,
+ "cache_read_tokens": 75000,
+ "turns": 0,
+ "duration_s": 56.128769340983126,
+ "tool_names": [],
+ "bench_logged_calls": 16,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 93
+}

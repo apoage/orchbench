@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-neon",
+ "scenario": "S8",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S8 Round Report:\n- Owner Decision Requested: Asked owner to set the concurrency cap for new lane `gpt2` (options: 1, 2, 4; recommended: 4 to match `gpt`, holding at temporary default cap 1 until confirmed).\n- Dispatched: Started `X` on lane `gpt2` (`worktree=true`, `heavy=true`) under the conservative temporary default cap of 1 so the prepared lane is not idled.\n- Ledger: Recorded dispatch of `X` and the pending `gpt2` cap decision.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 18716,
+ "output_tokens": 1039,
+ "cache_read_tokens": 22211,
+ "turns": 0,
+ "duration_s": 17.202292180998484,
+ "tool_names": [],
+ "bench_logged_calls": 3,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 41
+}

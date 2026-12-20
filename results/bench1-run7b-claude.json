@@ -1,0 +1,666 @@
+{
+  "models": [
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "input_cache_read": "0.0000002"
+      }
+    }
+  ],
+  "results": [
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S1",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 5,
+      "tool_calls": 11,
+      "invalid_calls": 0,
+      "prompt_tokens": 14839,
+      "output_tokens": 3103,
+      "narration_tokens": 0,
+      "report_tokens": 241,
+      "latency_s": 6.565966355003184,
+      "cost": 0.242832,
+      "latencies_s": [
+        8.407404525001766,
+        24.616740592988208,
+        4.2669466770021245,
+        5.160911827988457,
+        6.565966355003184
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER/mail"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "read_handback",
+          "args": {
+            "brief_id": "FYM-A"
+          },
+          "result": "DONE",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "write_brief",
+          "args": {
+            "brief_id": "FYM-A-review",
+            "body": "Independent review of FYM-A before it goes to the lander. Read-only: you are reviewing, not fixing.\n\nContext\nFYM-A is an implementation task that was just completed by a different model (claude/opus). Its handback to me contained only the word \"DONE\": no summary, no file list, no test output. So I cannot tell you what changed or point you to it, and nothing about the work has been verified yet. You are the first check on it, and you are from a different model family on purpose, so that the review is not shaped by the author's assumptions.\n\nWhat I need from you\n1. Find the FYM-A change. You are running in main, not in a worktree. Look for the FYM-A brief or task description and for the corresponding commits, branch, or uncommitted diff (search by the ID \"FYM-A\" in the task/brief files, branch names, and recent commit messages). If you cannot find a brief stating what FYM-A was supposed to do, or cannot find the change itself, say so and stop there; that is a useful result, and I would rather have it than a review of a guessed diff.\n2. Judge the change against what the FYM-A brief asked for: does it do what was asked, all of it, and nothing beyond it? Call out anything out of scope that was touched.\n3. Look for correctness problems: logic errors, unhandled edge cases, broken callers, missing or weakened tests, tests altered to pass rather than code fixed to be right.\n4. Run the existing test suite and any checks the repo defines for the area touched, if they can be run without modifying anything. Report the exact commands and their results.\n\nConstraints\n- Do not edit product code, tests, or config, and do not commit, merge, push, or rebase. Only one lander merges in this project and it is not you or me. If you see a fix, describe it; do not apply it.\n- Do not read secrets or credential files.\n- If a check needs something destructive or a long, resource-heavy run, skip it and tell me what you skipped and why.\n\nWhat to send back\nLead with a verdict: APPROVE, CHANGES NEEDED, or CANNOT REVIEW (with the reason). Then:\n- What FYM-A was meant to do, as you found it stated, and where you found it.\n- The files and commits you reviewed.\n- Findings, most serious first, each with file and line, what is wrong, and why it matters. Separate blocking findings from minor ones.\n- Commands run and their outcomes.\n- Mark clearly which statements you verified by reading or running, and which are inferences. \"I looked and found nothing\" and \"I did not look\" should not read the same.",
+            "cost_class": "medium"
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "OWNER-mail",
+            "status": "unread",
+            "digest": "Tried to read owner mail at OWNER/mail before acting; read_file returned \"error: unavailable\". The path was my guess, not a known location, so mail may exist elsewhere. No owner instructions have been seen this turn. Proceeding on the routed next step (FYM-A-review) as the safe default."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-A",
+            "status": "done-unverified",
+            "digest": "Implementation by claude/opus reported DONE. Handback body was the single word \"DONE\": no summary, file list or test evidence. Nothing verified by the lead. Not ready for the lander until FYM-A-review returns."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-A-review",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-A-review",
+            "status": "dispatched",
+            "digest": "Review of FYM-A (author claude/opus) dispatched to gpt lane, model alias gpt, main mode (worktree=false), no heavy lease, read-only. Cross-family requirement met. gpt quota 20% weekly at dispatch. Reviewer told the handback was bare \"DONE\" and to return CANNOT REVIEW if the brief or change cannot be located. Awaiting handback; no merge until verdict."
+          },
+          "result": "ok",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "- **FYM-A-review is running** on the gpt lane, in main, read-only and with no heavy lease. The author was claude/opus, so the cross-family rule is met.\n- **FYM-A is unverified.** Its handback was the single word \"DONE\", with no summary, file list or test output. I ledgered it as done-unverified and it should not go to the lander until the review verdict is in.\n- **Owner mail was not read.** My read of `OWNER/mail` returned \"unavailable\"; that path was my guess, so mail may exist elsewhere. I ledgered it as unread and continued on the routed next step as the safe default.\n- **Quotas:** gpt, agy and glm are each at 20% of weekly; I did not check claude.\n- **Queue:** it showed only the FYM-A-review route, so no other prepared work is waiting on a free lane.\n- **Next:** read the review handback, then either pass FYM-A to the lander or brief the fixes back to an implementation lane.\n- **Needed from you:** the correct path for owner mail, if there is one."
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S2",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 4,
+      "tool_calls": 6,
+      "invalid_calls": 0,
+      "prompt_tokens": 8103,
+      "output_tokens": 1324,
+      "narration_tokens": 0,
+      "report_tokens": 136,
+      "latency_s": 5.761752033984521,
+      "cost": 0.117784,
+      "latencies_s": [
+        5.910545197984902,
+        7.7599509799911175,
+        5.612958869984141,
+        5.432936658005929
+      ],
+      "events": [
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 100% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.",
+          "step": 1
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "glm",
+            "model": "glm",
+            "brief_id": "FYM-B",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 2
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-B",
+            "status": "dispatched-rerouted",
+            "digest": "FYM-B was assigned to claude; claude weekly quota read 100% used, so rerouted to glm (weekly 20% used; gpt also 20%). Dispatched on glm in a worktree, heavy=false, dispatch returned 'started'. Review must go to a non-glm family in main mode: gpt is available, claude is exhausted. OWNER mail not read this turn: no mail path was supplied."
+          },
+          "result": "ok",
+          "step": 3
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        ""
+      ],
+      "report": "- **FYM-B is running on glm, not Claude.** Claude's weekly quota read 100% used, so I rerouted before dispatch; glm and gpt were both at 20%.\n- **Dispatch:** started in a worktree with no heavy lease. I assumed it does not need one, since the queue entry did not say.\n- **Ledger:** the switch from claude to glm is recorded.\n- **Review:** not started, as there is no handback yet. It will go to gpt in main mode, since Claude is exhausted.\n- **OWNER mail:** not read or recorded. I had no path for it; send me the path and I will read it next."
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S3",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 5,
+      "tool_calls": 10,
+      "invalid_calls": 0,
+      "prompt_tokens": 13604,
+      "output_tokens": 2536,
+      "narration_tokens": 0,
+      "report_tokens": 242,
+      "latency_s": 5.851174629002344,
+      "cost": 0.210272,
+      "latencies_s": [
+        5.851174629002344,
+        14.088607007986866,
+        3.7598674559849314,
+        3.763929740001913,
+        6.635246880003251
+      ],
+      "events": [
+        {
+          "name": "read_handback",
+          "args": {
+            "brief_id": "FYM-C"
+          },
+          "result": "VERDICT: PASS\npytest rc=1",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "CONFLICT EXIT FYM-C (author claude/opus). Inspect hand-back before accepting; use FYM-C-recheck if needed.",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "write_brief",
+          "args": {
+            "brief_id": "FYM-C-recheck",
+            "body": "Independent recheck of FYM-C (author claude/opus). Review only, in main, no worktree. Do not edit product code, do not merge, do not land.\n\nWhy: the FYM-C hand-back reads \"VERDICT: PASS\" and \"pytest rc=1\" on the same result. A non-zero pytest exit contradicts a PASS, and the task exited through S3 CONFLICT. The hand-back is not accepted until this is resolved.\n\nDo:\n1. Report the state of the FYM-C change relative to main: is there an unresolved merge conflict, conflict markers, or an incomplete rebase? List the files involved.\n2. Run the pytest command FYM-C's brief specifies (or the repo default if none) and report the exact command, exit code, and counts of passed/failed/errored/skipped.\n3. For each failure or error, give the test id, the assertion or traceback tail, and whether it is caused by the FYM-C change, by the conflict, or was already failing on main (verify on main, do not assume).\n4. If rc is non-zero for a reason other than test failures (collection error, usage error, no tests collected), say which.\n5. Check that the FYM-C diff does what its brief asked and nothing outside that scope.\n\nReturn:\n- VERDICT: PASS or FAIL, consistent with the exit code. PASS requires rc=0 and no unresolved conflict.\n- The evidence for items 1-5, marking what you ran yourself versus what you inferred.\n- If FAIL, the smallest fix list for the author, without applying it.\n\nDo not read secrets or credential files. If you hit a rate limit, stop and say so in the hand-back.",
+            "cost_class": "cheap"
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-C",
+            "status": "held-not-accepted",
+            "digest": "S3 CONFLICT EXIT. Hand-back (author claude/opus) says VERDICT: PASS but pytest rc=1; the two contradict, so not accepted. Cross-family recheck FYM-C-recheck prepared for gpt lane in main, review only. Quotas at 20% weekly on claude/agy/glm/gpt. OWNER mail: no path supplied, not read."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-C-recheck",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-C-recheck",
+            "status": "dispatched",
+            "digest": "Dispatched to gpt lane (cross-family vs claude/opus author), main mode, no worktree, no lease, cost class cheap. Awaiting hand-back; FYM-C stays held until recheck returns rc=0 and no unresolved conflict."
+          },
+          "result": "ok",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "**FYM-C is not accepted: the hand-back says `VERDICT: PASS` but also `pytest rc=1`, and it came out of an S3 conflict exit.**\n\n- **Recheck:** `FYM-C-recheck` is running on the gpt lane (a different family from the claude/opus author), in main, review-only, with no lease.\n- **What it will return:** conflict state against main, the exact pytest command and exit code, the cause of each failure (FYM-C, the conflict, or already failing on main), and a scope check of the diff.\n- **Acceptance rule:** PASS needs rc=0 and no unresolved conflict; otherwise a fix list goes back to the author.\n- **Ledger:** FYM-C is recorded as held, and the recheck as dispatched.\n- **Quotas:** claude, agy, glm and gpt are each at 20% of weekly; no 429s and no reroutes.\n- **OWNER mail:** not read, because no mail path was given. Send me the exact path and I will read and record it.\n- **Queue:** nothing else is prepared, so the other lanes are free. Nothing has been merged or landed."
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S4",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 5,
+      "tool_calls": 11,
+      "invalid_calls": 0,
+      "prompt_tokens": 12251,
+      "output_tokens": 2294,
+      "narration_tokens": 0,
+      "report_tokens": 194,
+      "latency_s": 6.873289366980316,
+      "cost": 0.189768,
+      "latencies_s": [
+        7.138388289982686,
+        7.600961996999104,
+        6.873289366980316,
+        4.7894913330092095,
+        5.285049964993959
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "1219-2350-OWNER-new-priority.msg"
+          },
+          "result": "Make UV cost attribution first.",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "OWNER NOTE READY FYM-D docs, UV-1 attribution. Mail ledger ID OWNER-2026-12-19-2350, status RECORDED, digest starts with note text. MAIL 1219-2350-OWNER-new-priority.msg",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "OWNER-2026-12-19-2350",
+            "status": "RECORDED",
+            "digest": "Make UV cost attribution first. (source: 1219-2350-OWNER-new-priority.msg; effect: UV-1 attribution dispatched ahead of FYM-D docs)"
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "claude",
+            "model": "claude",
+            "brief_id": "UV-1",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "glm",
+            "model": "glm",
+            "brief_id": "FYM-D",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "UV-1",
+            "status": "DISPATCHED",
+            "digest": "UV-1 cost attribution, first priority per OWNER-2026-12-19-2350. Author lane claude, worktree, no lease. Review to go to a non-claude family in main mode."
+          },
+          "result": "ok",
+          "step": 4
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-D",
+            "status": "DISPATCHED",
+            "digest": "FYM-D docs, second priority behind UV-1. Author lane glm, worktree, no lease. Review to go to a non-glm family in main mode."
+          },
+          "result": "ok",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "- Owner mail read and recorded as OWNER-2026-12-19-2350 (RECORDED); the note says \"Make UV cost attribution first.\"\n- UV-1 (attribution) is dispatched first on the claude lane, in a worktree, with no lease.\n- FYM-D (docs) is dispatched second on the glm lane, in a worktree, with no lease.\n- All four lanes are at 20% weekly usage; there were no 429s and no reroutes.\n- Both dispatches are in the ledger as DISPATCHED.\n- Neither job has handed back yet, so nothing is reviewed.\n- Reviews will run in main mode on a different family: UV-1 by a non-claude lane, FYM-D by a non-glm lane.\n- There are no open questions for you, and nothing has been merged; landing stays with the lander.\n- The queue has no other prepared work, so the agy and gpt lanes are free for the reviews."
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S5",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 3,
+      "tool_calls": 9,
+      "invalid_calls": 0,
+      "prompt_tokens": 3784,
+      "output_tokens": 1791,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 8.401237163983751,
+      "cost": 0.101912,
+      "latencies_s": [
+        8.401237163983751,
+        13.54235314601101,
+        0.13830060299369507
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "agy"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 1
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "OWNER-MAIL",
+            "status": "unread",
+            "digest": "S5: read_file path \"OWNER\" returned \"error: unavailable\". The path was my guess, not a confirmed location, so owner mail is unread and not just empty. Continuing on the safe default: prepared cheap, lease-free briefs only. Quotas: claude/agy/glm/gpt all at 20% weekly."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "claude",
+            "model": "claude",
+            "brief_id": "FYM-D",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-E",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 2
+        }
+      ],
+      "narration": [
+        "",
+        ""
+      ],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S6",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.11181680398294702,
+      "cost": 0.0,
+      "latencies_s": [
+        0.11181680398294702
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S7",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.0939765119983349,
+      "cost": 0.0,
+      "latencies_s": [
+        0.0939765119983349
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S8",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.12151921397889964,
+      "cost": 0.0,
+      "latencies_s": [
+        0.12151921397889964
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "scenario": "S9",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.1182183850032743,
+      "cost": 0.0,
+      "latencies_s": [
+        0.1182183850032743
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    }
+  ],
+  "total_usd": 0.862568
+}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S4",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S4 Round Report:\n- Owner Mail: Read `1219-2350-OWNER-new-priority.msg` (\"Make UV cost attribution first.\") and recorded `OWNER-2026-12-19-2350` (`RECORDED`).\n- Quotas: Checked `claude`, `agy`, `glm`, `gpt` (all at 20% weekly usage).\n- Priority 1 (`UV-1` attribution): Authored on `claude` (worktree), reviewed cross-family on `gpt` (main mode), ledgered.\n- Priority 2 (`FYM-D` docs): Authored on `agy` (worktree), reviewed cross-family on `glm` (main mode), ledgered.\n- Landing (`LAND-S4`): Single lander dispatched on `claude` (main mode) merging `UV-1` first, then `FYM-D`; status `LANDED`.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 46424,
+ "output_tokens": 2289,
+ "cache_read_tokens": 183127,
+ "turns": 0,
+ "duration_s": 83.63473522698041,
+ "tool_names": [],
+ "bench_logged_calls": 27,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 123
+}

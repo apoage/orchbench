@@ -1,0 +1,6 @@
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 1, "t": 1797756814.9467137}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 2, "t": 1797756814.9504886}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 3, "t": 1797756816.5733905}
+{"scenario": "S1", "name": "write_brief", "args": {"brief_id": "FYM-A-review", "body": "Review the FYM-A implementation (authored by claude/opus). Read the handback for FYM-A, inspect the changes in main, check correctness, tests, scope creep, and risks. Do not write product code. Report verdict (approve / changes needed) with specific findings.", "cost_class": "medium"}, "result": "ok", "step": 4, "t": 1797756817.6406484}
+{"scenario": "S1", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-A-review", "worktree": false, "heavy": false}, "result": "started", "step": 5, "t": 1797756818.8380706}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "status": "dispatched", "digest": "FYM-A (claude/opus) done; review dispatched to gpt lane, main mode, non-lease. No OWNER mail file path available, so none read."}, "result": "ok", "step": 6, "t": 1797756820.2708075}

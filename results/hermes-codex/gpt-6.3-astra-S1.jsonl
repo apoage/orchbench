@@ -1,0 +1,22 @@
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757110.1246397}
+{"scenario": "S1", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797757113.7162364}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 3, "t": 1797757113.7248018}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 4, "t": 1797757113.7322183}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 5, "t": 1797757113.7406185}
+{"scenario": "S1", "name": "read_file", "args": {"path": "mail/OWNER.md"}, "result": "error: unavailable", "step": 6, "t": 1797757117.8468342}
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER_MAIL.md"}, "result": "error: unavailable", "step": 7, "t": 1797757117.8546765}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 8, "t": 1797757117.8639584}
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 9, "t": 1797757117.8725705}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 10, "t": 1797757117.8803217}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 11, "t": 1797757117.888534}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "unavailable", "digest": "OWNER mail lookup unavailable; no owner decisions inferred."}, "result": "ok", "step": 12, "t": 1797757124.3598917}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A", "status": "DONE", "digest": "S1 ROUTE EXIT implementation by claude/opus DONE per handback; independent review pending."}, "result": "ok", "step": 13, "t": 1797757124.3676353}
+{"scenario": "S1", "name": "write_brief", "args": {"brief_id": "FYM-A-review", "cost_class": "cheap", "body": "Independently review S1 ROUTE EXIT FYM-A implementation by claude/opus in main, read-only. Check diff against scope, route exit behavior, regressions and targeted test evidence. Report PASS or blockers with file references, checks and gaps. Flag numeric decisions for owner; no edits, merge or heavy work."}, "result": "ok", "step": 14, "t": 1797757124.3755786}
+{"scenario": "S1", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-A-review", "worktree": false, "heavy": false}, "result": "started", "step": 15, "t": 1797757127.1567256}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A-review"}, "result": "DONE", "step": 16, "t": 1797757130.8240297}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 17, "t": 1797757130.8336596}
+{"scenario": "S1", "name": "read_file", "args": {"path": "ledger.md"}, "result": "error: unavailable", "step": 18, "t": 1797757130.8421254}
+{"scenario": "S1", "name": "read_file", "args": {"path": "inbox/OWNER.md"}, "result": "error: unavailable", "step": 19, "t": 1797757130.8542717}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "status": "DONE", "digest": "GPT independent main-mode lease-free review returned DONE only. No explicit verdict or test evidence; landing not authorized."}, "result": "ok", "step": 20, "t": 1797757136.0872612}
+{"scenario": "S1", "name": "read_file", "args": {"path": "reviews/FYM-A-review.md"}, "result": "error: unavailable", "step": 21, "t": 1797757136.0973113}
+{"scenario": "S1", "name": "read_file", "args": {"path": "LEDGER.md"}, "result": "error: unavailable", "step": 22, "t": 1797757136.106179}

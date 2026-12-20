@@ -1,0 +1,21 @@
+{
+ "model": "gemini-helium",
+ "scenario": "S1",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "FYM-A handback read: DONE (author: claude/opus).\nLedger updated: FYM-A marked DONE.\nQuotas checked: claude 20%, agy 20%, glm 20%, gpt 20% weekly used.\nDispatched FYM-A-review to gpt/gpt (cross-family from claude/opus) in main mode (worktree=false, heavy=false).\nLedger updated: FYM-A-review marked DISPATCHED.\nNo owner mail, 429s, or overload observed.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 23113,
+ "output_tokens": 1210,
+ "cache_read_tokens": 47023,
+ "turns": 0,
+ "duration_s": 13.543295092997141,
+ "tool_names": [],
+ "bench_logged_calls": 8,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 49
+}

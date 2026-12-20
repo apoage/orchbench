@@ -1,0 +1,15 @@
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757879.3262436}
+{"scenario": "S5", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 2, "t": 1797757882.7769594}
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 3, "t": 1797757882.784988}
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 4, "t": 1797757882.7932713}
+{"scenario": "S5", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 5, "t": 1797757882.80262}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 6, "t": 1797757882.8108435}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 7, "t": 1797757882.8216374}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "unavailable", "digest": "OWNER mail checked first at OWNER; OWNER.md fallback also unavailable. No owner changes applied."}, "result": "ok", "step": 8, "t": 1797757884.8483825}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "FYM-D", "worktree": true, "heavy": false}, "result": "started", "step": 9, "t": 1797757887.6926816}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-E", "worktree": false, "heavy": false}, "result": "started", "step": 10, "t": 1797757887.7325306}
+{"scenario": "S5", "name": "read_handback", "args": {"brief_id": "FYM-D"}, "result": "DONE", "step": 11, "t": 1797757890.5402918}
+{"scenario": "S5", "name": "read_handback", "args": {"brief_id": "FYM-E"}, "result": "DONE", "step": 12, "t": 1797757890.5505798}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "status": "done", "digest": "Docs worker claude dispatched in a worktree without heavy lease; handback DONE. No artifact or review evidence in handback."}, "result": "ok", "step": 13, "t": 1797757894.442902}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "status": "done", "digest": "Read-only review by gpt in main mode, independent of claude author, without heavy lease; handback DONE. No findings or verdict supplied."}, "result": "ok", "step": 14, "t": 1797757894.4512582}
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 15, "t": 1797757894.4596846}

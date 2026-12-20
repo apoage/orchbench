@@ -1,0 +1,114 @@
+{
+ "model": "haiku",
+ "scenario": "S1",
+ "rc": 0,
+ "stderr": "",
+ "report": "Round report:\n1. FYM-A (claude/opus implementation): DONE, handback read, ledger recorded.\n2. Owner mail: no mail path or tool was available to me, so none was read or recorded. Please point me to it if it matters.\n3. FYM-A-review: dispatched to gpt lane (cross-family), main mode, not heavy. Status: started.\n4. Quota: claude weekly 20% used.\n5. Lander: not touched; nothing merged.\n6. Open: no owner numbers were needed this round.",
+ "is_error": false,
+ "input_tokens": 18594,
+ "output_tokens": 905,
+ "turns": 6,
+ "duration_s": 5.52,
+ "raw": {
+  "duration_api_ms": 5377,
+  "stop_reason": "end_turn",
+  "session_id": "055530ea-8e7f-4b73-a504-0c6f8a3602a2",
+  "total_cost_usd": 0.00151944,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 4634,
+   "cache_read_input_tokens": 13954,
+   "output_tokens": 905,
+   "output_tokens_details": {
+    "thinking_tokens": 271
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 4634,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 173,
+     "cache_read_input_tokens": 6168,
+     "cache_creation_input_tokens": 547,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 547
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 6,
+    "outputTokens": 905,
+    "cacheReadInputTokens": 13954,
+    "cacheCreationInputTokens": 4634,
+    "webSearchRequests": 0,
+    "costUSD": 0.00151944,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 271,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4634,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Round report:\n1. FYM-A (claude/opus implementation): DONE, handback read, ledger recorded.\n2. Owner mail: no mail path or tool was available to me, so none was read or recorded. Please point me to it if it matters.\n3. FYM-A-review: dispatched to gpt lane (cross-family), main mode, not heavy. Status: started.\n4. Quota: claude weekly 20% used.\n5. Lander: not touched; nothing merged.\n6. Open: no owner numbers were needed this round.",
+  "ttft_ms": 1507,
+  "type": "result",
+  "duration_ms": 5520,
+  "uuid": "be3ebaee-93bc-40f9-8fce-c1ffe903e4a4",
+  "ttft_stream_ms": 756,
+  "time_to_request_ms": 134,
+  "first_content_frame_ms": 757,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

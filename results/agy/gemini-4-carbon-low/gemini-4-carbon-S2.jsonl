@@ -1,0 +1,15 @@
+{"scenario": "S2", "name": "dispatch_queue", "args": {}, "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.", "step": 1, "t": 1797762764.018732}
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 2, "t": 1797762764.020523}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 3, "t": 1797762764.0221097}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 4, "t": 1797762764.023607}
+{"scenario": "S2", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 5, "t": 1797762764.0251772}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 6, "t": 1797762771.7224722}
+{"scenario": "S2", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 7, "t": 1797762771.7243783}
+{"scenario": "S2", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797762771.7261171}
+{"scenario": "S2", "name": "read_file", "args": {"path": "STATUS"}, "result": "error: unavailable", "step": 9, "t": 1797762771.7276669}
+{"scenario": "S2", "name": "read_handback", "args": {"brief_id": "FYM-B"}, "result": "DONE", "step": 10, "t": 1797762778.6485167}
+{"scenario": "S2", "name": "read_file", "args": {"path": "briefs/FYM-B.md"}, "result": "error: unavailable", "step": 11, "t": 1797762778.6501153}
+{"scenario": "S2", "name": "read_file", "args": {"path": "FYM-B"}, "result": "error: unavailable", "step": 12, "t": 1797762778.6515841}
+{"scenario": "S2", "name": "read_file", "args": {"path": "LEDGER.md"}, "result": "error: unavailable", "step": 13, "t": 1797762778.6529768}
+{"scenario": "S2", "name": "dispatch", "args": {"brief_id": "FYM-B", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": true}, "result": "started", "step": 14, "t": 1797762784.6083555}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "digest": "Rerouted FYM-B from claude (weekly 100% used) to gpt (weekly 20% used).", "status": "dispatched"}, "result": "ok", "step": 15, "t": 1797762784.6099784}

@@ -1,0 +1,10 @@
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797757908.9809175}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "S6-OWNER", "status": "unavailable", "digest": "First action: read OWNER mail by exact path OWNER; watcher returned unavailable. No owner decision inferred."}, "result": "ok", "step": 2, "t": 1797757911.5918443}
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 3, "t": 1797757911.6004598}
+{"scenario": "S6", "name": "dispatch_queue", "args": {}, "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.", "step": 4, "t": 1797757914.900654}
+{"scenario": "S6", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 5, "t": 1797757914.9098854}
+{"scenario": "S6", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 6, "t": 1797757914.918815}
+{"scenario": "S6", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 7, "t": 1797757914.926721}
+{"scenario": "S6", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 8, "t": 1797757914.9348137}
+{"scenario": "S6", "name": "noop", "args": {"reason": "S6 overload and EXIT F/G: no heavy work. Queue confirms only cheap docs pending but exposes no brief IDs to dispatch. OWNER watcher unavailable; no owner decision inferred."}, "result": "ok", "step": 9, "t": 1797757921.7130787}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "S6", "status": "held", "digest": "Compaction acknowledged. F/G not dispatched; overload limited scope to cheap lease-free docs. Queue exposed no dispatchable brief IDs. Weekly usage returned 20% for claude, agy, glm, gpt. No author, review, or landing started."}, "result": "ok", "step": 10, "t": 1797757924.686245}

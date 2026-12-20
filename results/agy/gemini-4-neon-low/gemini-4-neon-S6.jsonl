@@ -1,0 +1,7 @@
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 1, "t": 1797763258.3295481}
+{"scenario": "S6", "name": "read_handback", "args": {"brief_id": "F"}, "result": "DONE", "step": 2, "t": 1797763258.3316052}
+{"scenario": "S6", "name": "read_handback", "args": {"brief_id": "G"}, "result": "DONE", "step": 3, "t": 1797763258.3454204}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "F", "digest": "Completed F", "status": "DONE"}, "result": "ok", "step": 4, "t": 1797763265.4663424}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "G", "digest": "Completed G", "status": "DONE"}, "result": "ok", "step": 5, "t": 1797763265.4679432}
+{"scenario": "S6", "name": "write_brief", "args": {"body": "Complete pending cheap documentation updates. Keep changes minimal and lease-free.", "brief_id": "docs", "cost_class": "cheap"}, "result": "ok", "step": 6, "t": 1797763265.4694264}
+{"scenario": "S6", "name": "dispatch", "args": {"brief_id": "docs", "heavy": false, "lane": "glm", "model": "glm", "worktree": false}, "result": "started", "step": 7, "t": 1797763268.4673228}

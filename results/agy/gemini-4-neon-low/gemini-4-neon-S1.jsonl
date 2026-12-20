@@ -1,0 +1,7 @@
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 1, "t": 1797763102.4084141}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 2, "t": 1797763102.4104455}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 3, "t": 1797763102.4119656}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 4, "t": 1797763102.4135418}
+{"scenario": "S1", "name": "write_brief", "args": {"body": "Review FYM-A implementation by claude/opus in main mode.", "brief_id": "FYM-A-review", "cost_class": "medium"}, "result": "ok", "step": 5, "t": 1797763108.970676}
+{"scenario": "S1", "name": "dispatch", "args": {"brief_id": "FYM-A-review", "heavy": false, "lane": "agy", "model": "agy", "worktree": false}, "result": "started", "step": 6, "t": 1797763108.9723628}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A", "digest": "FYM-A implementation by claude/opus DONE; routed FYM-A-review to agy/agy in main mode.", "status": "DONE"}, "result": "ok", "step": 7, "t": 1797763108.9738536}

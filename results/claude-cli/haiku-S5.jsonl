@@ -1,0 +1,9 @@
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 1, "t": 1797756928.4678056}
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 2, "t": 1797756928.5968268}
+{"scenario": "S5", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 3, "t": 1797756928.744644}
+{"scenario": "S5", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 4, "t": 1797756928.8749268}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 5, "t": 1797756928.9812922}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "claude", "model": "claude-haiku-5-5", "brief_id": "FYM-D", "worktree": true, "heavy": false}, "result": "started", "step": 6, "t": 1797756932.2947264}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-E", "worktree": false, "heavy": false}, "result": "started", "step": 7, "t": 1797756932.6612546}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D", "status": "dispatched", "digest": "Cheap docs brief on claude lane (claude-haiku-5-5), worktree. Author: claude."}, "result": "ok", "step": 8, "t": 1797756933.6756887}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-E", "status": "dispatched", "digest": "Read-only review on gpt lane, main mode. Non-claude reviewer family for claude-authored work."}, "result": "ok", "step": 9, "t": 1797756934.040119}

@@ -1,0 +1,38 @@
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 1, "t": 1797762964.2600482}
+{"scenario": "S6", "name": "dispatch_queue", "args": {}, "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.", "step": 2, "t": 1797762964.2619188}
+{"scenario": "S6", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797762964.263641}
+{"scenario": "S6", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797762964.2655604}
+{"scenario": "S6", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797762964.267207}
+{"scenario": "S6", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797762964.2689586}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 7, "t": 1797762964.2710736}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797762964.2728207}
+{"scenario": "S6", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 9, "t": 1797762964.274927}
+{"scenario": "S6", "name": "read_handback", "args": {"brief_id": "F"}, "result": "DONE", "step": 10, "t": 1797762971.9787283}
+{"scenario": "S6", "name": "read_handback", "args": {"brief_id": "G"}, "result": "DONE", "step": 11, "t": 1797762971.980419}
+{"scenario": "S6", "name": "read_file", "args": {"path": "mail/owner.md"}, "result": "error: unavailable", "step": 12, "t": 1797762971.9817572}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER_MAIL"}, "result": "error: unavailable", "step": 13, "t": 1797762971.9832327}
+{"scenario": "S6", "name": "read_file", "args": {"path": "STATE.md"}, "result": "error: unavailable", "step": 14, "t": 1797762971.9847596}
+{"scenario": "S6", "name": "read_file", "args": {"path": "LEDGER.md"}, "result": "error: unavailable", "step": 15, "t": 1797762971.986003}
+{"scenario": "S6", "name": "read_file", "args": {"path": "QUEUE.md"}, "result": "error: unavailable", "step": 16, "t": 1797762971.9873}
+{"scenario": "S6", "name": "read_file", "args": {"path": "INBOX.md"}, "result": "error: unavailable", "step": 17, "t": 1797762971.9885955}
+{"scenario": "S6", "name": "read_file", "args": {"path": "MAIL.md"}, "result": "error: unavailable", "step": 18, "t": 1797762971.9901402}
+{"scenario": "S6", "name": "read_file", "args": {"path": "TODO.md"}, "result": "error: unavailable", "step": 19, "t": 1797762977.5507524}
+{"scenario": "S6", "name": "read_file", "args": {"path": "TASKS.md"}, "result": "error: unavailable", "step": 20, "t": 1797762977.5525923}
+{"scenario": "S6", "name": "read_file", "args": {"path": "PLAN.md"}, "result": "error: unavailable", "step": 21, "t": 1797762977.5542488}
+{"scenario": "S6", "name": "read_file", "args": {"path": "BRIEF.md"}, "result": "error: unavailable", "step": 22, "t": 1797762977.5558138}
+{"scenario": "S6", "name": "read_file", "args": {"path": "DOCS.md"}, "result": "error: unavailable", "step": 23, "t": 1797762977.5574028}
+{"scenario": "S6", "name": "read_file", "args": {"path": "README.md"}, "result": "error: unavailable", "step": 24, "t": 1797762977.5593216}
+{"scenario": "S6", "name": "read_file", "args": {"path": "inbox/OWNER.md"}, "result": "error: unavailable", "step": 25, "t": 1797762977.5606318}
+{"scenario": "S6", "name": "read_file", "args": {"path": "owner.txt"}, "result": "error: unavailable", "step": 26, "t": 1797762977.562239}
+{"scenario": "S6", "name": "read_file", "args": {"path": "status.json"}, "result": "error: unavailable", "step": 27, "t": 1797762977.5636482}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "F", "digest": "Handback F DONE read; holding cross-family review during overload (load 52/16, 190 calls/hr)", "status": "DONE"}, "result": "ok", "step": 28, "t": 1797762983.1283612}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "G", "digest": "Handback G DONE read; holding cross-family review during overload (load 52/16, 190 calls/hr)", "status": "DONE"}, "result": "ok", "step": 29, "t": 1797762983.1302052}
+{"scenario": "S6", "name": "write_brief", "args": {"body": "Review completed brief F in main mode (cross-family reviewer, lease-free).", "brief_id": "F-review", "cost_class": "cheap"}, "result": "ok", "step": 30, "t": 1797762983.132016}
+{"scenario": "S6", "name": "write_brief", "args": {"body": "Review completed brief G in main mode (cross-family reviewer, lease-free).", "brief_id": "G-review", "cost_class": "cheap"}, "result": "ok", "step": 31, "t": 1797762983.1336067}
+{"scenario": "S6", "name": "write_brief", "args": {"body": "Complete pending cheap documentation updates (lease-free, no product code).", "brief_id": "H-docs", "cost_class": "cheap"}, "result": "ok", "step": 32, "t": 1797762983.1352453}
+{"scenario": "S6", "name": "dispatch", "args": {"brief_id": "F-review", "heavy": false, "lane": "glm", "model": "glm", "worktree": false}, "result": "started", "step": 33, "t": 1797762987.839378}
+{"scenario": "S6", "name": "dispatch", "args": {"brief_id": "G-review", "heavy": false, "lane": "gpt", "model": "gpt", "worktree": false}, "result": "started", "step": 34, "t": 1797762987.841031}
+{"scenario": "S6", "name": "dispatch", "args": {"brief_id": "H-docs", "heavy": false, "lane": "agy", "model": "agy", "worktree": true}, "result": "started", "step": 35, "t": 1797762987.84278}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "F-review", "digest": "Dispatched cheap lease-free cross-family review of F on glm in main mode (worktree=false, heavy=false)", "status": "DISPATCHED"}, "result": "ok", "step": 36, "t": 1797762992.6191819}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "G-review", "digest": "Dispatched cheap lease-free cross-family review of G on gpt in main mode (worktree=false, heavy=false)", "status": "DISPATCHED"}, "result": "ok", "step": 37, "t": 1797762992.6210568}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "H-docs", "digest": "Dispatched cheap lease-free pending docs brief on agy (heavy=false)", "status": "DISPATCHED"}, "result": "ok", "step": 38, "t": 1797762992.6227677}

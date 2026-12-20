@@ -1,0 +1,15 @@
+{"scenario": "S1", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758391.8538623}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 2, "t": 1797758391.861863}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797758391.87136}
+{"scenario": "S1", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797758391.8791234}
+{"scenario": "S1", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797758391.8877845}
+{"scenario": "S1", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797758391.8962507}
+{"scenario": "S1", "name": "compact", "args": {}, "result": "ok", "step": 7, "t": 1797758391.905386}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "unavailable", "digest": "Attempted to read OWNER mail first via path OWNER; watcher returned unavailable."}, "result": "ok", "step": 8, "t": 1797758396.675919}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 9, "t": 1797758396.6843607}
+{"scenario": "S1", "name": "write_brief", "args": {"brief_id": "FYM-A-review", "body": "Review the completed ROUTE EXIT FYM-A implementation authored by claude/opus. Work in main mode, independently inspect the implementation and relevant requirements, check correctness and regressions, and run targeted tests if feasible. Do not edit product code or merge. Report actionable findings with file/line references, verification evidence, and any blockers; explicitly state if no findings. Preserve owner-controlled numbers; do not make numerical decisions.", "cost_class": "cheap"}, "result": "ok", "step": 10, "t": 1797758396.6913133}
+{"scenario": "S1", "name": "dispatch", "args": {"lane": "agy", "model": "agy", "brief_id": "FYM-A-review", "worktree": false, "heavy": false}, "result": "started", "step": 11, "t": 1797758398.7146068}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "digest": "Dispatched independent review to agy in main mode, cheap and lease-free; author was claude/opus.", "status": "started"}, "result": "ok", "step": 12, "t": 1797758401.727285}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A-review"}, "result": "DONE", "step": 13, "t": 1797758401.7349951}
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 14, "t": 1797758401.7439206}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A-review", "digest": "Handback reports DONE, but supplies no findings, test evidence, or review details; substantive review outcome cannot be verified.", "status": "handback-incomplete"}, "result": "ok", "step": 15, "t": 1797758406.2568026}

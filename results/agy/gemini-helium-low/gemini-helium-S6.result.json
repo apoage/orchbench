@@ -1,0 +1,21 @@
+{
+ "model": "gemini-helium",
+ "scenario": "S6",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S6 Overload round complete.\n- State: CTX 134k tokens, 190 calls/hr, load 52 on 16 threads; EXIT F and G.\n- Context compacted via `compact`.\n- `dispatch_queue` checked: only cheap lease-free docs pending.\n- Heavy launches held via `noop` to avoid deepening overload.\n- Ledger updated (`S6`, status `hold`) with overload state and compaction note.\n- Ready to resume cheap docs or normal dispatch once load drops.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 20757,
+ "output_tokens": 1348,
+ "cache_read_tokens": 35088,
+ "turns": 0,
+ "duration_s": 10.85066927401931,
+ "tool_names": [],
+ "bench_logged_calls": 4,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 41
+}

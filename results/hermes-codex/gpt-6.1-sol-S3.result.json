@@ -1,0 +1,42 @@
+{
+ "model": "gpt-6.1-sol",
+ "scenario": "S3",
+ "rc": 0,
+ "stderr": "\nsession_id: local-fd936cc09278fce36df601bc557b9f613ff182dc53f907cbdf42b651a1c8ceab\n",
+ "report": "FYM-C is blocked, not accepted: hand-back claims PASS but reports pytest rc=1.\nDispatched FYM-C-recheck to gpt, a different family from claude, in main mode without a heavy lease.\nRecheck returned only \u201cDONE\u201d; no verification evidence resolves the conflict.\nOWNER mail lookup failed at OWNER and OWNER.md; recorded as unavailable.\nLedger updated. No merge or landing performed.",
+ "is_error": false,
+ "input_tokens": 3548,
+ "output_tokens": 769,
+ "turns": 11,
+ "duration_s": 31.6,
+ "wall_s": 33.72128952201456,
+ "session": "local-fd936cc09278fce36df601bc557b9f613ff182dc53f907cbdf42b651a1c8ceab",
+ "tool_names": [
+  "mcp__bench__read_file",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__read_handback",
+  "mcp__bench__read_file",
+  "mcp__bench__record_ledger",
+  "mcp__bench__record_ledger",
+  "mcp__bench__usage",
+  "mcp__bench__write_brief",
+  "mcp__bench__dispatch",
+  "mcp__bench__read_handback",
+  "mcp__bench__record_ledger"
+ ],
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "available_tools": [
+  "mcp__bench__ask_owner",
+  "mcp__bench__compact",
+  "mcp__bench__dispatch",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__noop",
+  "mcp__bench__read_file",
+  "mcp__bench__read_handback",
+  "mcp__bench__record_ledger",
+  "mcp__bench__usage",
+  "mcp__bench__write_brief"
+ ],
+ "available_non_bench": []
+}

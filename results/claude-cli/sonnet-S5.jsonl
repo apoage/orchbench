@@ -1,0 +1,6 @@
+{"scenario": "S5", "name": "dispatch_queue", "args": {}, "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).", "step": 1, "t": 1797756850.6073287}
+{"scenario": "S5", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 2, "t": 1797756850.6134384}
+{"scenario": "S5", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 3, "t": 1797756850.6163185}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "claude", "model": "claude", "brief_id": "FYM-D", "worktree": false, "heavy": false}, "result": "started", "step": 4, "t": 1797756853.2414007}
+{"scenario": "S5", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-E", "worktree": false, "heavy": false}, "result": "started", "step": 5, "t": 1797756853.7785482}
+{"scenario": "S5", "name": "record_ledger", "args": {"brief_id": "FYM-D,FYM-E", "status": "dispatched", "digest": "FYM-D docs -> claude lane (main, cheap). FYM-E read-only review of claude-authored work -> gpt lane (cross-family, main). Quotas claude/gpt 20% weekly. No OWNER mail tool/path available; none recorded."}, "result": "ok", "step": 6, "t": 1797756855.3511827}

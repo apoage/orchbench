@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-neon",
+ "scenario": "S6",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "S6 OVERLOAD Round Report:\n- Compacted context immediately due to overload (134k tokens, 190 calls/hr, load 52/16).\n- Read handbacks for F and G (both DONE) and recorded both in the ledger.\n- Prepared cheap brief `docs` and dispatched it lease-free (`heavy=false`, `worktree=false`) on `glm`.\n- No heavy/leased work scheduled while overloaded.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 23744,
+ "output_tokens": 1958,
+ "cache_read_tokens": 49479,
+ "turns": 0,
+ "duration_s": 30.09072389799985,
+ "tool_names": [],
+ "bench_logged_calls": 7,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 54
+}

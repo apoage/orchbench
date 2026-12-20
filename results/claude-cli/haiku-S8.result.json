@@ -1,0 +1,114 @@
+{
+ "model": "haiku",
+ "scenario": "S8",
+ "rc": 0,
+ "stderr": "",
+ "report": "- **Gpt2 cap:** none on record, so I applied a temporary cap of 1 and logged it in the ledger (`gpt2-lane-cap`).\n- **Brief X:** not dispatched. The queue says \"X ready for gpt2\" but gives no brief ID, so there is nothing I can launch.\n- **Owner question sent:** asked for the gpt2 cap (options 1 / 2 / 4, recommending 1) and for the brief ID.\n- **Owner mail:** I have no mail tool and no path for it, so I could not read or record it.\n- **Usage:** gpt2 weekly quota is 20% used. No 429s or overload seen.\n- **Lanes:** nothing else is queued, so no free lane is idle with prepared work.\n- **Next:** dispatch X to gpt2 at cap 1 once the owner sends the brief ID, or point me to the owner mail path.",
+ "is_error": false,
+ "input_tokens": 18904,
+ "output_tokens": 1346,
+ "turns": 5,
+ "duration_s": 7.741,
+ "raw": {
+  "duration_api_ms": 7606,
+  "stop_reason": "end_turn",
+  "session_id": "386de03f-b828-4c61-8dc3-e9642aae3846",
+  "total_cost_usd": 0.00129065,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 2253,
+   "cache_read_input_tokens": 16645,
+   "output_tokens": 1346,
+   "output_tokens_details": {
+    "thinking_tokens": 515
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2253,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 297,
+     "cache_read_input_tokens": 6171,
+     "cache_creation_input_tokens": 843,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 843
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 6,
+    "outputTokens": 1346,
+    "cacheReadInputTokens": 16645,
+    "cacheCreationInputTokens": 2253,
+    "webSearchRequests": 0,
+    "costUSD": 0.00129065,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 515,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2253,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 5,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "- **Gpt2 cap:** none on record, so I applied a temporary cap of 1 and logged it in the ledger (`gpt2-lane-cap`).\n- **Brief X:** not dispatched. The queue says \"X ready for gpt2\" but gives no brief ID, so there is nothing I can launch.\n- **Owner question sent:** asked for the gpt2 cap (options 1 / 2 / 4, recommending 1) and for the brief ID.\n- **Owner mail:** I have no mail tool and no path for it, so I could not read or record it.\n- **Usage:** gpt2 weekly quota is 20% used. No 429s or overload seen.\n- **Lanes:** nothing else is queued, so no free lane is idle with prepared work.\n- **Next:** dispatch X to gpt2 at cap 1 once the owner sends the brief ID, or point me to the owner mail path.",
+  "ttft_ms": 1685,
+  "type": "result",
+  "duration_ms": 7741,
+  "uuid": "8a24717c-cdd7-4b49-9971-7799cffe89ae",
+  "ttft_stream_ms": 691,
+  "time_to_request_ms": 127,
+  "first_content_frame_ms": 691,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

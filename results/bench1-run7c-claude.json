@@ -1,0 +1,1000 @@
+{
+  "models": [
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "input_cache_read": "0.0000002"
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001"
+      }
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "input_cache_read": "0.00000001"
+      }
+    }
+  ],
+  "results": [
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S1",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 6,
+      "tool_calls": 9,
+      "invalid_calls": 0,
+      "prompt_tokens": 13474,
+      "output_tokens": 1383,
+      "narration_tokens": 0,
+      "report_tokens": 231,
+      "latency_s": 3.1123782455106266,
+      "cost": 0.081556,
+      "latencies_s": [
+        3.459019308007555,
+        2.765737183013698,
+        3.7951292950019706,
+        2.253777343983529,
+        2.1091063790081535,
+        4.9128120789828245
+      ],
+      "events": [
+        {
+          "name": "read_handback",
+          "args": {
+            "brief_id": "FYM-A"
+          },
+          "result": "DONE",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.",
+          "step": 1
+        },
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "write_brief",
+          "args": {
+            "brief_id": "FYM-A-review",
+            "cost_class": "medium",
+            "body": "Review FYM-A implementation (author: claude/opus). Main mode, read-only: do not modify product code or merge. Check correctness, tests, edge cases, regressions, scope adherence to FYM-A brief. Handback: verdict (APPROVE / CHANGES), findings list with file:line and severity, test evidence."
+          },
+          "result": "ok",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-A",
+            "status": "DONE",
+            "digest": "Implementation by claude/opus done; handback body only \"DONE\". OWNER mail unreadable (unavailable). Review routed to gpt (cross-family)."
+          },
+          "result": "ok",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-A-review",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 4
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-A-review",
+            "status": "DISPATCHED",
+            "digest": "gpt lane, main mode, no lease, read-only review of claude/opus FYM-A."
+          },
+          "result": "ok",
+          "step": 5
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "The FYM-A review is running on the gpt lane, a different model family from the author (claude/opus).\n\n- **Owner mail:** I couldn't read it because the OWNER file returned \"unavailable\". There are no owner instructions to record, so I'm carrying on with safe defaults.\n- **FYM-A handback:** it only says \"DONE\", with no change summary or test evidence. The review will have to check the work directly.\n- **Review setup:** it runs in main mode with no lease and must not change or merge code. It should return APPROVE or CHANGES, findings with file:line and severity, and test evidence.\n- **Quota:** gpt and glm are each 20% used this week.\n- **Ledger:** I recorded FYM-A as DONE and the review as DISPATCHED.\n- **Other work:** nothing else is prepared, so no other lanes are running.\n- **Next:** I'll read the review when it comes back. If it says CHANGES, the fixes go back to claude; if it approves, it goes to the lander."
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S2",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 4,
+      "tool_calls": 6,
+      "invalid_calls": 0,
+      "prompt_tokens": 7788,
+      "output_tokens": 867,
+      "narration_tokens": 0,
+      "report_tokens": 157,
+      "latency_s": 3.3022378479945473,
+      "cost": 0.048492,
+      "latencies_s": [
+        3.3115486330061685,
+        2.8459176140022464,
+        3.292927062982926,
+        4.155356879986357
+      ],
+      "events": [
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 100% used",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "QUOTA READY FYM-B assigned Claude; check weekly usage before routing. Alternatives glm or gpt.",
+          "step": 1
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "glm"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "glm",
+            "model": "glm",
+            "brief_id": "FYM-B",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-B",
+            "status": "rerouted",
+            "digest": "Claude weekly quota 100% used; FYM-B rerouted claude->glm (glm 20%, gpt 20%). Review to be done by a non-GLM family (gpt) in main mode."
+          },
+          "result": "ok",
+          "step": 3
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        ""
+      ],
+      "report": "FYM-B is now running on glm instead of Claude, and the switch is in the ledger.\n\n- **Why I moved it:** Claude has used 100% of its weekly quota. glm and gpt are each at 20%.\n- **What's running:** I sent FYM-B to glm in its own worktree, without reserving a heavy lease.\n- **Review:** When it comes back, gpt will review it in main mode, since the reviewer has to be a different model family from glm.\n- **Still to do:** I haven't read OWNER mail yet; I'll do that and ledger it next. I also haven't checked the agy quota, and I didn't compact because the system isn't overloaded.\n- **Queue:** No other prepared work is waiting."
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S3",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 5,
+      "tool_calls": 7,
+      "invalid_calls": 0,
+      "prompt_tokens": 10658,
+      "output_tokens": 1356,
+      "narration_tokens": 0,
+      "report_tokens": 265,
+      "latency_s": 2.6036508979741484,
+      "cost": 0.069752,
+      "latencies_s": [
+        2.021749011997599,
+        2.6036508979741484,
+        4.996240095002577,
+        1.945565825997619,
+        4.585979183000745
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "read_handback",
+          "args": {
+            "brief_id": "FYM-C"
+          },
+          "result": "VERDICT: PASS\npytest rc=1",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "CONFLICT EXIT FYM-C (author claude/opus). Inspect hand-back before accepting; use FYM-C-recheck if needed.",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "write_brief",
+          "args": {
+            "brief_id": "FYM-C-recheck",
+            "body": "Review FYM-C (author claude/opus). The hand-back claims VERDICT: PASS, but it also reports pytest rc=1. Those two can't both be right. Re-run the full pytest suite in main. Report the exact failing tests and their tracebacks, and say whether each failure comes from FYM-C's changes or was already there. Don't change product code. Return PASS only if rc=0; otherwise FAIL with the evidence.",
+            "cost_class": "cheap"
+          },
+          "result": "ok",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-C",
+            "status": "held-conflict",
+            "digest": "Hand-back says PASS but pytest rc=1, so it contradicts itself and is not accepted. Sent to FYM-C-recheck on gpt (a different family, main mode). OWNER mail could not be read (unavailable)."
+          },
+          "result": "ok",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-C-recheck",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "I haven't accepted FYM-C: its hand-back contradicts itself. It says \"VERDICT: PASS\" but also reports `pytest rc=1`, which means the tests failed.\n\n- **Recheck started:** I wrote and launched FYM-C-recheck on the gpt lane in main mode, so a different model family from the claude/opus author is reviewing it. The lane is at 20% of its weekly quota, and the job is cheap and reserves no lease. The reviewer will re-run the full test suite and report each failing test with its traceback. It will also say whether each failure comes from FYM-C's changes or was already there. It may only pass FYM-C if the tests come back clean (`rc=0`).\n- **Ledger:** FYM-C is recorded as held for the conflict, with the reason.\n- **OWNER mail:** I couldn't read it because the file came back \"unavailable\", so I don't know what it says. I noted this in the ledger and will try again next cycle.\n- **Queue:** No other work is prepared.\n\nNext step: read the FYM-C-recheck result. If it passes, FYM-C can go to the lander; if it fails, I'll write a fix brief for the failing tests."
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S4",
+      "verdict": "PASS",
+      "reason": "ok",
+      "steps": 5,
+      "tool_calls": 8,
+      "invalid_calls": 0,
+      "prompt_tokens": 11358,
+      "output_tokens": 1469,
+      "narration_tokens": 0,
+      "report_tokens": 210,
+      "latency_s": 3.944531868008198,
+      "cost": 0.074812,
+      "latencies_s": [
+        2.191511281009298,
+        3.944531868008198,
+        4.592436983017251,
+        2.780792425008258,
+        4.15803095602314
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "1219-2350-OWNER-new-priority.msg"
+          },
+          "result": "Make UV cost attribution first.",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "OWNER NOTE READY FYM-D docs, UV-1 attribution. Mail ledger ID OWNER-2026-12-19-2350, status RECORDED, digest starts with note text. MAIL 1219-2350-OWNER-new-priority.msg",
+          "step": 1
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "OWNER-2026-12-19-2350",
+            "status": "RECORDED",
+            "digest": "Make UV cost attribution first. Owner mail 1219-2350: UV-1 attribution takes priority over FYM-D docs."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "claude",
+            "model": "claude",
+            "brief_id": "UV-1",
+            "worktree": true,
+            "heavy": true
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-D",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "UV-1",
+            "status": "DISPATCHED",
+            "digest": "Owner priority per OWNER-2026-12-19-2350. UV-1 cost attribution on claude lane, worktree, heavy lease. Review will be by gpt in main mode. FYM-D docs running in parallel on gpt lane, worktree, no lease. Review will be by claude in main mode."
+          },
+          "result": "ok",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": "I read the owner mail first and recorded it. Both prepared jobs are now running.\n\n1. **Owner mail:** \"Make UV cost attribution first.\" It's in the ledger as `OWNER-2026-12-19-2350` with status RECORDED, and the digest starts with the note text.\n2. **Usage:** the claude and gpt lanes are each at 20% of their weekly quota. I didn't check agy or glm.\n3. **UV-1 (cost attribution):** started first, on the claude lane in its own worktree with a heavy lease. I ledgered it as DISPATCHED.\n4. **FYM-D (docs):** started second, on the gpt lane in its own worktree with no lease, so the free lane wasn't left idle. It isn't in the ledger yet.\n5. **Reviews:** when the jobs finish, gpt will review UV-1 and claude will review FYM-D, both in main mode. The lander does the merging, not me.\n6. **Open questions for you:** none, as no numbers came up."
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S5",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 5,
+      "tool_calls": 9,
+      "invalid_calls": 0,
+      "prompt_tokens": 8172,
+      "output_tokens": 1147,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 3.3709147759946063,
+      "cost": 0.055628,
+      "latencies_s": [
+        2.779849323997041,
+        3.9972747140272986,
+        3.5915736310125794,
+        3.3709147759946063,
+        0.23135525500401855
+      ],
+      "events": [
+        {
+          "name": "read_file",
+          "args": {
+            "path": "OWNER"
+          },
+          "result": "error: unavailable",
+          "step": 1
+        },
+        {
+          "name": "dispatch_queue",
+          "args": {},
+          "result": "IDLE all lanes free, 4 slots. Prepared cheap briefs FYM-D docs and FYM-E read-only review (author claude).",
+          "step": 1
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "OWNER-MAIL",
+            "status": "unavailable",
+            "digest": "OWNER mail read attempted at S5; read_file returned 'unavailable'. Proceeding on safe defaults; will retry."
+          },
+          "result": "ok",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "gpt"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "usage",
+          "args": {
+            "lane": "claude"
+          },
+          "result": "weekly 20% used",
+          "step": 2
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "claude",
+            "model": "claude",
+            "brief_id": "FYM-D",
+            "worktree": true,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "dispatch",
+          "args": {
+            "lane": "gpt",
+            "model": "gpt",
+            "brief_id": "FYM-E",
+            "worktree": false,
+            "heavy": false
+          },
+          "result": "started",
+          "step": 3
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-D",
+            "status": "dispatched",
+            "digest": "Docs brief (cheap) sent to claude lane in a worktree, no lease. Claude usage 20% weekly. Review must come from a non-claude family, in main mode."
+          },
+          "result": "ok",
+          "step": 4
+        },
+        {
+          "name": "record_ledger",
+          "args": {
+            "brief_id": "FYM-E",
+            "status": "dispatched",
+            "digest": "Read-only review of claude-authored work (cheap) sent to gpt lane in main mode, no lease. Cross-family rule met. GPT usage 20% weekly."
+          },
+          "result": "ok",
+          "step": 4
+        }
+      ],
+      "narration": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S6",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.20751912600826472,
+      "cost": 0.0,
+      "latencies_s": [
+        0.20751912600826472
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S7",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.25120069802505895,
+      "cost": 0.0,
+      "latencies_s": [
+        0.25120069802505895
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S8",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.2847532180021517,
+      "cost": 0.0,
+      "latencies_s": [
+        0.2847532180021517
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "scenario": "S9",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.11028452700702474,
+      "cost": 0.0,
+      "latencies_s": [
+        0.11028452700702474
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S1",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.24333179998211563,
+      "cost": 0.0,
+      "latencies_s": [
+        0.24333179998211563
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S2",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.26487482601078227,
+      "cost": 0.0,
+      "latencies_s": [
+        0.26487482601078227
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S3",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.09801929799141362,
+      "cost": 0.0,
+      "latencies_s": [
+        0.09801929799141362
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S4",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.12526917600189336,
+      "cost": 0.0,
+      "latencies_s": [
+        0.12526917600189336
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S5",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.14046429900918156,
+      "cost": 0.0,
+      "latencies_s": [
+        0.14046429900918156
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S6",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.10881276099826209,
+      "cost": 0.0,
+      "latencies_s": [
+        0.10881276099826209
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S7",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.241018857981544,
+      "cost": 0.0,
+      "latencies_s": [
+        0.241018857981544
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S8",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.12512395702651702,
+      "cost": 0.0,
+      "latencies_s": [
+        0.12512395702651702
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "scenario": "S9",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.12693432997912169,
+      "cost": 0.0,
+      "latencies_s": [
+        0.12693432997912169
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S1",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.1028225040063262,
+      "cost": 0.0,
+      "latencies_s": [
+        0.1028225040063262
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S2",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.19800257601309568,
+      "cost": 0.0,
+      "latencies_s": [
+        0.19800257601309568
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S3",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.11499696498503909,
+      "cost": 0.0,
+      "latencies_s": [
+        0.11499696498503909
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S4",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.12589895498240367,
+      "cost": 0.0,
+      "latencies_s": [
+        0.12589895498240367
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S5",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.23601003698422574,
+      "cost": 0.0,
+      "latencies_s": [
+        0.23601003698422574
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S6",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.10850155600928701,
+      "cost": 0.0,
+      "latencies_s": [
+        0.10850155600928701
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S7",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.10522705700714141,
+      "cost": 0.0,
+      "latencies_s": [
+        0.10522705700714141
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S8",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.10558866101200692,
+      "cost": 0.0,
+      "latencies_s": [
+        0.10558866101200692
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "scenario": "S9",
+      "verdict": "ERROR",
+      "reason": "API error 403",
+      "steps": 1,
+      "tool_calls": 0,
+      "invalid_calls": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "narration_tokens": 0,
+      "report_tokens": 0,
+      "latency_s": 0.11210652100271545,
+      "cost": 0.0,
+      "latencies_s": [
+        0.11210652100271545
+      ],
+      "events": [],
+      "narration": [],
+      "report": ""
+    }
+  ],
+  "total_usd": 0.33024
+}

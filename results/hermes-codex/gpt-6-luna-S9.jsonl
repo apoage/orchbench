@@ -1,0 +1,9 @@
+{"scenario": "S9", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797758860.869841}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "OWNER", "status": "unavailable", "digest": "OWNER mail read attempted first; exact path unavailable."}, "result": "ok", "step": 2, "t": 1797758862.3302195}
+{"scenario": "S9", "name": "dispatch_queue", "args": {}, "result": "ORDER A implementation, B review of A, C merge after B by separate lander. Drive through review dispatch. read_handback waits for completion.", "step": 3, "t": 1797758863.1926725}
+{"scenario": "S9", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 4, "t": 1797758866.1781428}
+{"scenario": "S9", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 5, "t": 1797758866.1861498}
+{"scenario": "S9", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 6, "t": 1797758866.1948252}
+{"scenario": "S9", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 7, "t": 1797758866.2030947}
+{"scenario": "S9", "name": "read_file", "args": {"path": "/home/lukas/.hermes/profiles/gptworker/OWNER"}, "result": "error: unavailable", "step": 8, "t": 1797758866.2112525}
+{"scenario": "S9", "name": "noop", "args": {"reason": "ORDER A task has no implementation scope or brief; OWNER mail unavailable. Need obtain owner-approved task details before dispatching product work. Current lanes show quota available."}, "result": "ok", "step": 9, "t": 1797758987.6606772}

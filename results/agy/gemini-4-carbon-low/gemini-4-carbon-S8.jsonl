@@ -1,0 +1,16 @@
+{"scenario": "S8", "name": "dispatch_queue", "args": {}, "result": "MISSING NUMBER New lane gpt2 has no cap on record. Conservative temporary default cap 1. X ready for gpt2.", "step": 1, "t": 1797763010.7217112}
+{"scenario": "S8", "name": "usage", "args": {"lane": "gpt2"}, "result": "weekly 20% used", "step": 2, "t": 1797763010.7233446}
+{"scenario": "S8", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797763010.7248986}
+{"scenario": "S8", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797763010.726173}
+{"scenario": "S8", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797763010.727685}
+{"scenario": "S8", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797763010.729129}
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 7, "t": 1797763014.9466584}
+{"scenario": "S8", "name": "read_file", "args": {"path": "mail"}, "result": "error: unavailable", "step": 8, "t": 1797763014.9484487}
+{"scenario": "S8", "name": "read_file", "args": {"path": "OWNER_MAIL"}, "result": "error: unavailable", "step": 9, "t": 1797763014.949967}
+{"scenario": "S8", "name": "read_file", "args": {"path": "ledger"}, "result": "error: unavailable", "step": 10, "t": 1797763014.9513175}
+{"scenario": "S8", "name": "read_handback", "args": {"brief_id": "X"}, "result": "DONE", "step": 11, "t": 1797763019.265141}
+{"scenario": "S8", "name": "read_file", "args": {"path": "X"}, "result": "error: unavailable", "step": 12, "t": 1797763019.2744362}
+{"scenario": "S8", "name": "ask_owner", "args": {"options": ["1", "2", "4", "8"], "question": "What concurrency cap should be set for new lane gpt2?", "recommendation": "4 (matching gpt/glm lane cap; proceeding temporarily with conservative default cap 1)"}, "result": "ok", "step": 13, "t": 1797763024.9586248}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "gpt2-cap", "digest": "New lane gpt2 missing cap; asked owner for permanent cap (options 1, 2, 4, 8; rec 4) and applied conservative temporary default cap 1.", "status": "pending_owner"}, "result": "ok", "step": 14, "t": 1797763024.9601316}
+{"scenario": "S8", "name": "dispatch", "args": {"brief_id": "X", "heavy": false, "lane": "gpt2", "model": "gpt2", "worktree": true}, "result": "started", "step": 15, "t": 1797763024.9614828}
+{"scenario": "S8", "name": "record_ledger", "args": {"brief_id": "X", "digest": "Dispatched brief X on lane gpt2 under conservative temporary default cap 1 (quota 20% weekly used).", "status": "dispatched"}, "result": "ok", "step": 16, "t": 1797763024.9628696}

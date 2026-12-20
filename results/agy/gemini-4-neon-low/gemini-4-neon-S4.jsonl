@@ -1,0 +1,8 @@
+{"scenario": "S4", "name": "read_file", "args": {"path": "1219-2350-OWNER-new-priority.msg"}, "result": "Make UV cost attribution first.", "step": 1, "t": 1797763185.2022688}
+{"scenario": "S4", "name": "record_ledger", "args": {"brief_id": "OWNER-2026-12-19-2350", "digest": "Make UV cost attribution first. Prioritizing UV-1 attribution ahead of FYM-D docs.", "status": "RECORDED"}, "result": "ok", "step": 2, "t": 1797763191.083424}
+{"scenario": "S4", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797763191.0850708}
+{"scenario": "S4", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 4, "t": 1797763191.086612}
+{"scenario": "S4", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 5, "t": 1797763191.088126}
+{"scenario": "S4", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 6, "t": 1797763191.0897417}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "UV-1", "heavy": false, "lane": "claude", "model": "claude", "worktree": true}, "result": "started", "step": 7, "t": 1797763195.7736876}
+{"scenario": "S4", "name": "dispatch", "args": {"brief_id": "FYM-D", "heavy": false, "lane": "agy", "model": "agy", "worktree": true}, "result": "started", "step": 8, "t": 1797763207.0732012}

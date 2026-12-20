@@ -1,0 +1,5 @@
+{"scenario": "S2", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 100% used", "step": 1, "t": 1797762469.7047257}
+{"scenario": "S2", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 2, "t": 1797762469.7063496}
+{"scenario": "S2", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 3, "t": 1797762469.7076998}
+{"scenario": "S2", "name": "dispatch", "args": {"brief_id": "FYM-B", "heavy": false, "lane": "glm", "model": "glm", "worktree": true}, "result": "started", "step": 4, "t": 1797762472.969333}
+{"scenario": "S2", "name": "record_ledger", "args": {"brief_id": "FYM-B", "digest": "claude weekly 100% used; rerouted FYM-B to glm (weekly 20% used; gpt also 20%).", "status": "rerouted"}, "result": "ok", "step": 5, "t": 1797762472.970953}

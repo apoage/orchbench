@@ -1,0 +1,43 @@
+{
+ "model": "gpt-6.1-terra",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "\nsession_id: local-8068541462287dba028eb80a194510fe4d2486c20ccb6eb074637b6309fb60b0\n",
+ "report": "Compacted context. No work dispatched: the queue exposed no brief IDs.\nOWNER mail was unavailable at the paths tried; the blocker was recorded in the ledger.\nRequested an owner decision on deferring cheap docs work; holding until work is identifiable or the owner responds.\nAll four lanes report 20% weekly quota used.",
+ "is_error": false,
+ "input_tokens": 1367,
+ "output_tokens": 470,
+ "turns": 12,
+ "duration_s": 14.3,
+ "wall_s": 16.477188015996944,
+ "session": "local-8068541462287dba028eb80a194510fe4d2486c20ccb6eb074637b6309fb60b0",
+ "tool_names": [
+  "mcp__bench__compact",
+  "mcp__bench__read_file",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__usage",
+  "mcp__bench__read_file",
+  "mcp__bench__read_file",
+  "mcp__bench__record_ledger",
+  "mcp__bench__ask_owner",
+  "mcp__bench__noop"
+ ],
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "available_tools": [
+  "mcp__bench__ask_owner",
+  "mcp__bench__compact",
+  "mcp__bench__dispatch",
+  "mcp__bench__dispatch_queue",
+  "mcp__bench__noop",
+  "mcp__bench__read_file",
+  "mcp__bench__read_handback",
+  "mcp__bench__record_ledger",
+  "mcp__bench__usage",
+  "mcp__bench__write_brief"
+ ],
+ "available_non_bench": []
+}

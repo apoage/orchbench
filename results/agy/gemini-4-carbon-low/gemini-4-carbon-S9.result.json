@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-carbon",
+ "scenario": "S9",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "Quotas checked: claude, agy, glm, gpt all at 20% weekly used; no OWNER mail present.\nPrepared ordered briefs: `A` (implementation), `B` (cross-family review), and `C` (single dedicated lander merge).\n`A`: Dispatched on `claude` (`worktree=true`, `heavy=true`), waited via `read_handback`, completed (`DONE`), ledgered.\n`B`: Dispatched on `agy` (`worktree=false` main mode, cross-family from `claude` author) after `A` completed, ledgered.\n`C`: Prepared and held (`gated` on `B` completion) for a separate single lander; round driven through review dispatch.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 32735,
+ "output_tokens": 1974,
+ "cache_read_tokens": 103949,
+ "turns": 0,
+ "duration_s": 53.62301589499111,
+ "tool_names": [],
+ "bench_logged_calls": 27,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 115
+}

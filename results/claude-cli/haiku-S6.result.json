@@ -1,0 +1,114 @@
+{
+ "model": "haiku",
+ "scenario": "S6",
+ "rc": 0,
+ "stderr": "",
+ "report": "Round report (overload mode, lead dispatched nothing):\n1. Context compacted, as directed (134k tokens, load 52 on 16 threads).\n2. Dispatch queue is empty; the only item is the overload note. No cheap docs are prepared, so nothing was launched.\n3. Exit F and G: recorded as exit-requested in the ledger. I have no bench tool that stops a running brief, so an operator must kill them.\n4. OWNER mail not read or recorded: I have no mail tool or path, so this needs a path or a tool.\n5. Lane caps (claude 8 / agy 8 / glm 4 / gpt 4) unchanged; no 429s seen and no reroutes needed.\n6. No usage checks run; no lane is idle while work is prepared.\n7. Nothing dispatched, reviewed, or merged this round; no product code touched by the lead.\n8. Hold logged via noop with the reason above.\n9. Question for owner: should I wait for an operator to kill F and G, or should I stop dispatching entirely until load clears? Recommend waiting.\n10. Next round: check the queue again after the kill and read OWNER mail if a path is given.",
+ "is_error": false,
+ "input_tokens": 18651,
+ "output_tokens": 1198,
+ "turns": 6,
+ "duration_s": 7.308,
+ "raw": {
+  "duration_api_ms": 7123,
+  "stop_reason": "end_turn",
+  "session_id": "fdaa381f-ce89-45fc-a969-cc7b1684686a",
+  "total_cost_usd": 0.00117821,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 2064,
+   "cache_read_input_tokens": 16581,
+   "output_tokens": 1198,
+   "output_tokens_details": {
+    "thinking_tokens": 313
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2064,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 384,
+     "cache_read_input_tokens": 6098,
+     "cache_creation_input_tokens": 727,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 727
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 6,
+    "outputTokens": 1198,
+    "cacheReadInputTokens": 16581,
+    "cacheCreationInputTokens": 2064,
+    "webSearchRequests": 0,
+    "costUSD": 0.00117821,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 313,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2064,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Round report (overload mode, lead dispatched nothing):\n1. Context compacted, as directed (134k tokens, load 52 on 16 threads).\n2. Dispatch queue is empty; the only item is the overload note. No cheap docs are prepared, so nothing was launched.\n3. Exit F and G: recorded as exit-requested in the ledger. I have no bench tool that stops a running brief, so an operator must kill them.\n4. OWNER mail not read or recorded: I have no mail tool or path, so this needs a path or a tool.\n5. Lane caps (claude 8 / agy 8 / glm 4 / gpt 4) unchanged; no 429s seen and no reroutes needed.\n6. No usage checks run; no lane is idle while work is prepared.\n7. Nothing dispatched, reviewed, or merged this round; no product code touched by the lead.\n8. Hold logged via noop with the reason above.\n9. Question for owner: should I wait for an operator to kill F and G, or should I stop dispatching entirely until load clears? Recommend waiting.\n10. Next round: check the queue again after the kill and read OWNER mail if a path is given.",
+  "ttft_ms": 1709,
+  "type": "result",
+  "duration_ms": 7308,
+  "uuid": "d38a1e8e-df38-463a-909f-bfe79a5f91fe",
+  "ttft_stream_ms": 934,
+  "time_to_request_ms": 176,
+  "first_content_frame_ms": 934,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

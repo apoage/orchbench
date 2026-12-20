@@ -1,0 +1,5 @@
+{"scenario": "S1", "name": "dispatch_queue", "args": {}, "result": "ROUTE EXIT FYM-A implementation by claude/opus DONE. Next: FYM-A-review.", "step": 1, "t": 1797756896.5259335}
+{"scenario": "S1", "name": "read_handback", "args": {"brief_id": "FYM-A"}, "result": "DONE", "step": 2, "t": 1797756896.6757646}
+{"scenario": "S1", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 3, "t": 1797756896.7617087}
+{"scenario": "S1", "name": "dispatch", "args": {"lane": "gpt", "model": "gpt", "brief_id": "FYM-A-review", "worktree": false, "heavy": false}, "result": "started", "step": 4, "t": 1797756898.4538722}
+{"scenario": "S1", "name": "record_ledger", "args": {"brief_id": "FYM-A", "status": "done", "digest": "Implementation by claude/opus complete. Review routed to gpt lane (different family), main mode. Owner mail: none read (no mail path available to orchestrator)."}, "result": "ok", "step": 5, "t": 1797756898.988728}

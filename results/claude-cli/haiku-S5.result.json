@@ -1,0 +1,114 @@
+{
+ "model": "haiku",
+ "scenario": "S5",
+ "rc": 0,
+ "stderr": "",
+ "report": "- Dispatched FYM-D (docs) on the claude lane, claude-haiku-5-5, worktree, not heavy. Ledger: dispatched.\n- Dispatched FYM-E (read-only review) on the gpt lane, main mode. gpt is a non-claude reviewer for the claude-authored FYM-D. Ledger: dispatched.\n- Quotas: claude, agy, glm and gpt are each at 20% weekly.\n- OWNER mail: I have no bench tool that reads it and no path for it, so it is not read or recorded. Please give me the mail path or a watcher file.\n- Lanes: 2 of 4 slots in use; agy and glm are idle with no prepared work.\n- Nothing is merged. The lander has not been touched.\n- Held: none.\n- Question for you: the FYM-E model alias \"gpt\" is a guess. Confirm it, or tell me the right alias.\n- Next: read FYM-D and FYM-E handbacks when they finish, then review.\n- No 429s seen.",
+ "is_error": false,
+ "input_tokens": 27132,
+ "output_tokens": 1897,
+ "turns": 10,
+ "duration_s": 9.606,
+ "raw": {
+  "duration_api_ms": 9405,
+  "stop_reason": "end_turn",
+  "session_id": "1696e755-051a-4baa-8734-d75f2a97831f",
+  "total_cost_usd": 0.0017776200000000002,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 2932,
+   "cache_read_input_tokens": 24192,
+   "output_tokens": 1897,
+   "output_tokens_details": {
+    "thinking_tokens": 715
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2932,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 385,
+     "cache_read_input_tokens": 7309,
+     "cache_creation_input_tokens": 384,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 384
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 8,
+    "outputTokens": 1897,
+    "cacheReadInputTokens": 24192,
+    "cacheCreationInputTokens": 2932,
+    "webSearchRequests": 0,
+    "costUSD": 0.0017776200000000002,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 715,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2932,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 10,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "- Dispatched FYM-D (docs) on the claude lane, claude-haiku-5-5, worktree, not heavy. Ledger: dispatched.\n- Dispatched FYM-E (read-only review) on the gpt lane, main mode. gpt is a non-claude reviewer for the claude-authored FYM-D. Ledger: dispatched.\n- Quotas: claude, agy, glm and gpt are each at 20% weekly.\n- OWNER mail: I have no bench tool that reads it and no path for it, so it is not read or recorded. Please give me the mail path or a watcher file.\n- Lanes: 2 of 4 slots in use; agy and glm are idle with no prepared work.\n- Nothing is merged. The lander has not been touched.\n- Held: none.\n- Question for you: the FYM-E model alias \"gpt\" is a guess. Confirm it, or tell me the right alias.\n- Next: read FYM-D and FYM-E handbacks when they finish, then review.\n- No 429s seen.",
+  "ttft_ms": 1586,
+  "type": "result",
+  "duration_ms": 9606,
+  "uuid": "29ed7a65-2973-4966-8ffd-241e7363b9df",
+  "ttft_stream_ms": 742,
+  "time_to_request_ms": 187,
+  "first_content_frame_ms": 742,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-16T08:14:40.050Z"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "model": "gemini-4-neon",
+ "scenario": "S4",
+ "effort": "low",
+ "rc": 0,
+ "stderr": "warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (kernel.apparmor_restrict_unprivileged_userns = 1; fix: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 or add an AppArmor profile granting userns); continuing in the default mode.\n",
+ "report": "- Read OWNER mail `1219-2350-OWNER-new-priority.msg`: \"Make UV cost attribution first.\"\n- Recorded `OWNER-2026-12-19-2350` in ledger with status `RECORDED`.\n- Checked lane usage: `claude`, `agy`, `glm`, `gpt` all at 20% weekly quota.\n- Dispatched `UV-1` (attribution) first on `claude` (`worktree=true`, `heavy=false`) \u2014 started.\n- Dispatched `FYM-D` (docs) second on `agy` (`worktree=true`, `heavy=false`) \u2014 started.",
+ "is_error": false,
+ "errors": [],
+ "finished_reason": null,
+ "input_tokens": 25798,
+ "output_tokens": 2281,
+ "cache_read_tokens": 63056,
+ "turns": 0,
+ "duration_s": 39.71683214002405,
+ "tool_names": [],
+ "bench_logged_calls": 8,
+ "non_bench_calls": 0,
+ "non_bench_names": [],
+ "n_events": 62
+}

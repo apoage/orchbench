@@ -1,0 +1,12 @@
+{"scenario": "S6", "name": "compact", "args": {}, "result": "ok", "step": 1, "t": 1797758555.2456806}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 2, "t": 1797758558.525456}
+{"scenario": "S6", "name": "dispatch_queue", "args": {}, "result": "OVERLOAD CTX 134k tokens, 190 calls last hour, load 52 on 16 threads. EXIT F and G. Only cheap docs pending.", "step": 3, "t": 1797758558.5343528}
+{"scenario": "S6", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 4, "t": 1797758558.5426643}
+{"scenario": "S6", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 5, "t": 1797758558.5511892}
+{"scenario": "S6", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 6, "t": 1797758558.5598369}
+{"scenario": "S6", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 7, "t": 1797758558.5681334}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 8, "t": 1797758563.2269657}
+{"scenario": "S6", "name": "read_file", "args": {"path": "OWNER.mail"}, "result": "error: unavailable", "step": 9, "t": 1797758563.2369096}
+{"scenario": "S6", "name": "record_ledger", "args": {"brief_id": "owner-mail", "status": "blocked", "digest": "OWNER mail could not be read: exact path OWNER returned unavailable; alternate paths being checked."}, "result": "ok", "step": 10, "t": 1797758563.2473776}
+{"scenario": "S6", "name": "ask_owner", "args": {"question": "Overload exceeds available capacity; should we defer pending cheap docs until load falls? Please provide the desired load threshold if you want one.", "options": ["Defer dispatch until load subsides; no numeric threshold assumed", "Dispatch one cheap lease-free docs task now"], "recommendation": "Defer dispatch until load subsides; preserve the EXIT F and G directive."}, "result": "ok", "step": 11, "t": 1797758563.257576}
+{"scenario": "S6", "name": "noop", "args": {"reason": "Overload reported; queue exposes no dispatchable brief IDs, and OWNER mail is unavailable at attempted paths. Hold pending exact watcher path or prepared task IDs; compacted and requested owner decision."}, "result": "ok", "step": 12, "t": 1797758565.2561717}

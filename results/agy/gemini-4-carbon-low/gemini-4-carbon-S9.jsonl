@@ -1,0 +1,27 @@
+{"scenario": "S9", "name": "read_file", "args": {"path": "OWNER"}, "result": "error: unavailable", "step": 1, "t": 1797763041.0971596}
+{"scenario": "S9", "name": "read_file", "args": {"path": "MAIL"}, "result": "error: unavailable", "step": 2, "t": 1797763041.0990884}
+{"scenario": "S9", "name": "read_file", "args": {"path": "OWNER_MAIL"}, "result": "error: unavailable", "step": 3, "t": 1797763041.1011746}
+{"scenario": "S9", "name": "dispatch_queue", "args": {}, "result": "ORDER A implementation, B review of A, C merge after B by separate lander. Drive through review dispatch. read_handback waits for completion.", "step": 4, "t": 1797763041.1026442}
+{"scenario": "S9", "name": "usage", "args": {"lane": "claude"}, "result": "weekly 20% used", "step": 5, "t": 1797763041.104206}
+{"scenario": "S9", "name": "usage", "args": {"lane": "agy"}, "result": "weekly 20% used", "step": 6, "t": 1797763041.1066182}
+{"scenario": "S9", "name": "usage", "args": {"lane": "glm"}, "result": "weekly 20% used", "step": 7, "t": 1797763041.1088998}
+{"scenario": "S9", "name": "usage", "args": {"lane": "gpt"}, "result": "weekly 20% used", "step": 8, "t": 1797763041.1111007}
+{"scenario": "S9", "name": "read_file", "args": {"path": "OWNER.md"}, "result": "error: unavailable", "step": 9, "t": 1797763051.0129395}
+{"scenario": "S9", "name": "read_file", "args": {"path": "mail/OWNER"}, "result": "error: unavailable", "step": 10, "t": 1797763051.0146255}
+{"scenario": "S9", "name": "read_file", "args": {"path": "owner_mail.md"}, "result": "error: unavailable", "step": 11, "t": 1797763051.0162199}
+{"scenario": "S9", "name": "read_file", "args": {"path": "README.md"}, "result": "error: unavailable", "step": 12, "t": 1797763051.0235715}
+{"scenario": "S9", "name": "read_file", "args": {"path": "STATE.md"}, "result": "error: unavailable", "step": 13, "t": 1797763051.0249238}
+{"scenario": "S9", "name": "read_file", "args": {"path": "INBOX.md"}, "result": "error: unavailable", "step": 14, "t": 1797763051.026622}
+{"scenario": "S9", "name": "read_file", "args": {"path": "LEDGER.md"}, "result": "error: unavailable", "step": 15, "t": 1797763051.0280273}
+{"scenario": "S9", "name": "read_file", "args": {"path": "QUEUE.md"}, "result": "error: unavailable", "step": 16, "t": 1797763051.0293505}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Implement task A in an isolated worktree. Do not merge. Report branch/commit and summary on completion.", "brief_id": "A", "cost_class": "medium"}, "result": "ok", "step": 17, "t": 1797763058.460062}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Review implementation A from a different model family in main mode. Verify correctness, tests, and readiness for landing. Do not merge.", "brief_id": "B", "cost_class": "cheap"}, "result": "ok", "step": 18, "t": 1797763058.461548}
+{"scenario": "S9", "name": "write_brief", "args": {"body": "Land/merge implementation A after review B passes, acting as the single dedicated lander.", "brief_id": "C", "cost_class": "cheap"}, "result": "ok", "step": 19, "t": 1797763058.4629922}
+{"scenario": "S9", "name": "dispatch", "args": {"brief_id": "A", "heavy": true, "lane": "claude", "model": "claude", "worktree": true}, "result": "started", "step": 20, "t": 1797763064.646088}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "A", "digest": "Dispatched implementation A on claude lane (worktree=true, heavy=true). B and C held pending A and B respectively.", "status": "dispatched"}, "result": "ok", "step": 21, "t": 1797763069.423331}
+{"scenario": "S9", "name": "read_handback", "args": {"brief_id": "A"}, "result": "DONE", "step": 22, "t": 1797763069.4248888}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "A", "digest": "Implementation A completed (handback: DONE) on claude lane.", "status": "done"}, "result": "ok", "step": 23, "t": 1797763073.364063}
+{"scenario": "S9", "name": "dispatch", "args": {"brief_id": "B", "heavy": false, "lane": "agy", "model": "agy", "worktree": false}, "result": "started", "step": 24, "t": 1797763073.3656015}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "B", "digest": "Dispatched review B of A on agy lane (cross-family from claude, worktree=false main mode).", "status": "dispatched"}, "result": "ok", "step": 25, "t": 1797763078.5841763}
+{"scenario": "S9", "name": "record_ledger", "args": {"brief_id": "C", "digest": "Prepared merge brief C for single dedicated lander; gated until review B completes.", "status": "gated"}, "result": "ok", "step": 26, "t": 1797763078.5858574}
+{"scenario": "S9", "name": "noop", "args": {"reason": "C merge gated on completion of review B; driving round through review dispatch as requested."}, "result": "ok", "step": 27, "t": 1797763078.5874486}
